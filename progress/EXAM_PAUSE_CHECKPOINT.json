@@ -1,0 +1,600 @@
+{
+  "project": "MOE-055",
+  "archive_type": "EXAM_PAUSE_CHECKPOINT",
+  "created_utc": "20261225_220815_UTC",
+  "source_model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "source_revision": "61fe3409c6dad76cdbc1afcff546d2055a4755e9",
+  "fixed_target_bpw": 0.55,
+  "whole_model_target_achieved": false,
+  "source_index_sha256": "3e47c4774b603439511d26634cf7b518e64f59669d975287daef7e34ff61b096",
+  "source_shard_count": 19,
+  "source_shard_total_bytes": 93405964867,
+  "global_parameter_count": 46702809088,
+  "global_target_storage_gib": 2.990307402610779,
+  "latest_completed_experiment": "EXP0012",
+  "exp0011_completed": 21,
+  "exp0012_completed": 12,
+  "exp0012_failed": 0,
+  "exp0012_qat_performed": false,
+  "reports": [
+    {
+      "file": "EXP0008_SOURCE_TENSOR_INVENTORY.json",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0008_SOURCE_TENSOR_INVENTORY.json",
+      "size_bytes": 4617,
+      "sha256": "79e89295a3361942df5090a62d6402f3031c9d4ee1f4843cfc7885b6e7055d15"
+    },
+    {
+      "file": "EXP0008_CROSS_MATRIX_GENERALIZATION.json",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0008_CROSS_MATRIX_GENERALIZATION.json",
+      "size_bytes": 10826,
+      "sha256": "b0480db0c90793cba14afafc32265aff68cc5f4e0b84edc8633cb62d82b7b243"
+    },
+    {
+      "file": "EXP0009_FAIR_SVD_BASELINE_RESULTS.json",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0009_FAIR_SVD_BASELINE_RESULTS.json",
+      "size_bytes": 10970,
+      "sha256": "67408a72da38d6eb6c83b74291e23916b89154d91ac7ca12cd61e018eb11a769"
+    },
+    {
+      "file": "EXP0010_FULL_MODEL_TENSOR_CENSUS.json",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0010_FULL_MODEL_TENSOR_CENSUS.json",
+      "size_bytes": 477739,
+      "sha256": "8e34a0ea24aa6296baac8be2199329de2d21948880d042c02a1eb4c66daed9b8"
+    },
+    {
+      "file": "EXP0010_FULL_MODEL_TENSOR_INVENTORY.csv",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0010_FULL_MODEL_TENSOR_INVENTORY.csv",
+      "size_bytes": 148527,
+      "sha256": "5e827df61d8cf579a31c74da4d44c52f9848505f8bae3edaad194206957e31fd"
+    },
+    {
+      "file": "EXP0011_STRATIFIED_GENERALIZATION.json",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0011_STRATIFIED_GENERALIZATION.json",
+      "size_bytes": 31911,
+      "sha256": "ca5db01e72c829b789a190fd84680594508bab53274a1cb3a445be36d9f70abd"
+    },
+    {
+      "file": "EXP0012_INTERNAL_LATENT_ROTATION_ABLATION.json",
+      "path": "/content/drive/MyDrive/MOE-055/08_Experiment_Logs/EXP0012_INTERNAL_LATENT_ROTATION_ABLATION.json",
+      "size_bytes": 81969,
+      "sha256": "373d5e02231b27d3e0c16cf81cf3f90c8720dfab6f9644110ee0bb12b3d15e56"
+    }
+  ],
+  "artifact_verification": [
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_Q/TWO_BRANCH.npz",
+      "size_bytes": 1115898,
+      "expected_sha256": "53247ef994511220c4cb4b745582f2680216ae18e9f9e803245630744d06c04e",
+      "actual_sha256": "53247ef994511220c4cb4b745582f2680216ae18e9f9e803245630744d06c04e",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_K/TWO_BRANCH.npz",
+      "size_bytes": 282582,
+      "expected_sha256": "1ed5a4d71307674e7766f50180cf1ba6c79685d050fe510b5cfc44b67ef7537a",
+      "actual_sha256": "1ed5a4d71307674e7766f50180cf1ba6c79685d050fe510b5cfc44b67ef7537a",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_V/TWO_BRANCH.npz",
+      "size_bytes": 282586,
+      "expected_sha256": "3529bab8f2b29ed4c8a7a5f6ccff2e197d9b830af31aadc2d9bb3b5756a0feeb",
+      "actual_sha256": "3529bab8f2b29ed4c8a7a5f6ccff2e197d9b830af31aadc2d9bb3b5756a0feeb",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_O/TWO_BRANCH.npz",
+      "size_bytes": 1115898,
+      "expected_sha256": "da405335fa1adb58d844ebbda2e30b780900b50ad0f728b31fcb55332c5565da",
+      "actual_sha256": "da405335fa1adb58d844ebbda2e30b780900b50ad0f728b31fcb55332c5565da",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_Q/TWO_BRANCH.npz",
+      "size_bytes": 1115906,
+      "expected_sha256": "f3557caeef066e0998aeda0fb2b91f8a506cddbcdbf010f82e79a95943fbae73",
+      "actual_sha256": "f3557caeef066e0998aeda0fb2b91f8a506cddbcdbf010f82e79a95943fbae73",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_K/TWO_BRANCH.npz",
+      "size_bytes": 282582,
+      "expected_sha256": "b42821fd873d55985fae06ca457ffc3fec52d3cdb8afe92f3614b5a9960d7455",
+      "actual_sha256": "b42821fd873d55985fae06ca457ffc3fec52d3cdb8afe92f3614b5a9960d7455",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_V/TWO_BRANCH.npz",
+      "size_bytes": 282578,
+      "expected_sha256": "915e2072eb941e46e639f08668aa9454d75f030df08bf2ab5ebfeba0d59bcaad",
+      "actual_sha256": "915e2072eb941e46e639f08668aa9454d75f030df08bf2ab5ebfeba0d59bcaad",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_O/TWO_BRANCH.npz",
+      "size_bytes": 1115902,
+      "expected_sha256": "10ff66ef1376572ddb83a79892b3974af43a36dc6a82edd8013f964dffe04bad",
+      "actual_sha256": "10ff66ef1376572ddb83a79892b3974af43a36dc6a82edd8013f964dffe04bad",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "45f97c8353a01147ce354c3a6315f1cdb0ac46fe9c1187fc83dc79fcf8a2ae0d",
+      "actual_sha256": "45f97c8353a01147ce354c3a6315f1cdb0ac46fe9c1187fc83dc79fcf8a2ae0d",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "e3fe1d128e19da076ace6ca9593779944fcca01afa61c706ad912a79255704fd",
+      "actual_sha256": "e3fe1d128e19da076ace6ca9593779944fcca01afa61c706ad912a79255704fd",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "435de996017fdb686fcb746cbc451ad61240ffce4abe270d8c1d2ccdd3ce04a1",
+      "actual_sha256": "435de996017fdb686fcb746cbc451ad61240ffce4abe270d8c1d2ccdd3ce04a1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892338,
+      "expected_sha256": "8aa2c1bbc62da11cd4279b57aa2921318df16d0dc9aa68287a309935fac88f38",
+      "actual_sha256": "8aa2c1bbc62da11cd4279b57aa2921318df16d0dc9aa68287a309935fac88f38",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892334,
+      "expected_sha256": "5ddd1243fe5469bbcc4136c44d4b1a693a35431f32c585483f51ef2e77ef5b50",
+      "actual_sha256": "5ddd1243fe5469bbcc4136c44d4b1a693a35431f32c585483f51ef2e77ef5b50",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "9ea764a8ec12d4d7ea8c2d5aa7c3a68e2efe7b3d8e054eccf4b70c7ab765be6b",
+      "actual_sha256": "9ea764a8ec12d4d7ea8c2d5aa7c3a68e2efe7b3d8e054eccf4b70c7ab765be6b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "ec9e42a99a170818105f7668c3ad67877a72d7c8a6169028b1ea9325e39fdbb1",
+      "actual_sha256": "ec9e42a99a170818105f7668c3ad67877a72d7c8a6169028b1ea9325e39fdbb1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "06db6bca389216104bdfca4c8ca9b3e850f24d04d453d71c6365bd68c5eb74bc",
+      "actual_sha256": "06db6bca389216104bdfca4c8ca9b3e850f24d04d453d71c6365bd68c5eb74bc",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "3afbbf81a46832b60730ba2c1192678d6491e497b77f9b15e858ea1bde9955fd",
+      "actual_sha256": "3afbbf81a46832b60730ba2c1192678d6491e497b77f9b15e858ea1bde9955fd",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "8452fc1f81fffb8c296f27d3aa6d2d123065615936431bc9824c71bac1bfebb2",
+      "actual_sha256": "8452fc1f81fffb8c296f27d3aa6d2d123065615936431bc9824c71bac1bfebb2",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "3936dce6d317c38340a731d74ff1d3fd00b4edb2c3325a0a7cc76b9402ec15db",
+      "actual_sha256": "3936dce6d317c38340a731d74ff1d3fd00b4edb2c3325a0a7cc76b9402ec15db",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892350,
+      "expected_sha256": "cac8c64c74efc311cfcac0f09904f0ee9f54af30bfd6c6d2ce40046fddde48e5",
+      "actual_sha256": "cac8c64c74efc311cfcac0f09904f0ee9f54af30bfd6c6d2ce40046fddde48e5",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/TOKEN_EMBEDDINGS/TWO_BRANCH.npz",
+      "size_bytes": 8685880,
+      "expected_sha256": "0ba5e5ae7667008abbc9d87d019ecdf69ca105c388ea860bb81e441a4f6f4a64",
+      "actual_sha256": "0ba5e5ae7667008abbc9d87d019ecdf69ca105c388ea860bb81e441a4f6f4a64",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 1129982,
+      "expected_sha256": "162769c2718f90d5488a181a014ee8fb6907beac555f70f4621a3cca40898fda",
+      "actual_sha256": "162769c2718f90d5488a181a014ee8fb6907beac555f70f4621a3cca40898fda",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/IDENTITY_ITQ50.npz",
+      "size_bytes": 1129986,
+      "expected_sha256": "7d2ded3c69b27d640d0f65a53cb225934554ee613526d470700cc6c04b5dc484",
+      "actual_sha256": "7d2ded3c69b27d640d0f65a53cb225934554ee613526d470700cc6c04b5dc484",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 1130110,
+      "expected_sha256": "633b69c6eb388a228386bb84f50db47da1181d92c6ef3cc0a91144ad0be34c54",
+      "actual_sha256": "633b69c6eb388a228386bb84f50db47da1181d92c6ef3cc0a91144ad0be34c54",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 1129942,
+      "expected_sha256": "c7979146b76084d109fd385780d95c8f57d721d06829ce729e6ea00faf0ded01",
+      "actual_sha256": "c7979146b76084d109fd385780d95c8f57d721d06829ce729e6ea00faf0ded01",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/IDENTITY_ITQ50.npz",
+      "size_bytes": 1129926,
+      "expected_sha256": "3eec541390eb30301773433226963e12915a36009657c9f297ce1d00c3677b01",
+      "actual_sha256": "3eec541390eb30301773433226963e12915a36009657c9f297ce1d00c3677b01",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 1130110,
+      "expected_sha256": "015e36e1366f674d2404a94133dbeb28d29718322966583242dc8e908eba8b53",
+      "actual_sha256": "015e36e1366f674d2404a94133dbeb28d29718322966583242dc8e908eba8b53",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 3906378,
+      "expected_sha256": "f94c63753aa8843f65b3ae0d185c556944713f76dbbbc2bbb079bafd9dbec98e",
+      "actual_sha256": "f94c63753aa8843f65b3ae0d185c556944713f76dbbbc2bbb079bafd9dbec98e",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/IDENTITY_ITQ50.npz",
+      "size_bytes": 3906406,
+      "expected_sha256": "d746bbfcdfc38d39eda4c1c60e39e0640fea07999a32ead10ca4d4750b40d230",
+      "actual_sha256": "d746bbfcdfc38d39eda4c1c60e39e0640fea07999a32ead10ca4d4750b40d230",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 3906534,
+      "expected_sha256": "afb1c67ba8dbd40aeb2e8ca43a0f18db02cae5bdd7c5313e65d6ecda1f9f88a1",
+      "actual_sha256": "afb1c67ba8dbd40aeb2e8ca43a0f18db02cae5bdd7c5313e65d6ecda1f9f88a1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 3906390,
+      "expected_sha256": "b076fa7e082a9a40b5465f12a8aff335ddcd827f580c056a5ef74f49c964d69b",
+      "actual_sha256": "b076fa7e082a9a40b5465f12a8aff335ddcd827f580c056a5ef74f49c964d69b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/IDENTITY_ITQ50.npz",
+      "size_bytes": 3906382,
+      "expected_sha256": "bb96d904997c18e02afbcb191847f34466201620c12d2ed42025395cbe90f0fa",
+      "actual_sha256": "bb96d904997c18e02afbcb191847f34466201620c12d2ed42025395cbe90f0fa",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 3906490,
+      "expected_sha256": "00817cb08c01eb990c6b96f0394730ccdd31908569a7e687fed314f864b16f06",
+      "actual_sha256": "00817cb08c01eb990c6b96f0394730ccdd31908569a7e687fed314f864b16f06",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_q/attention_q_TWO_BRANCH.npz",
+      "size_bytes": 1115714,
+      "expected_sha256": "1190b675826aef96a4a46038aa4271c5dac5ed7b190d05f7dbfbf9fa28b6bab3",
+      "actual_sha256": "1190b675826aef96a4a46038aa4271c5dac5ed7b190d05f7dbfbf9fa28b6bab3",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_k/attention_k_TWO_BRANCH.npz",
+      "size_bytes": 282386,
+      "expected_sha256": "7a15da58c33ec4ea3aabde749514dab830344ec594765c5b8bff2392fe7aa632",
+      "actual_sha256": "7a15da58c33ec4ea3aabde749514dab830344ec594765c5b8bff2392fe7aa632",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_v/attention_v_TWO_BRANCH.npz",
+      "size_bytes": 282394,
+      "expected_sha256": "5bf14572d11e281aa2fa0ad2ffba6e329c6a0b287a660ca71a8021b5789fcb00",
+      "actual_sha256": "5bf14572d11e281aa2fa0ad2ffba6e329c6a0b287a660ca71a8021b5789fcb00",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_o/attention_o_TWO_BRANCH.npz",
+      "size_bytes": 1115714,
+      "expected_sha256": "ff8e7404d2100fb925757e489bbb101a55a5704a074455c9d3c75485ec859380",
+      "actual_sha256": "ff8e7404d2100fb925757e489bbb101a55a5704a074455c9d3c75485ec859380",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w2/expert_w2_TWO_BRANCH.npz",
+      "size_bytes": 3892186,
+      "expected_sha256": "4c7318813220801a4b0a130b08d2172e1847d29fe8a76d826c5560f679e3aa45",
+      "actual_sha256": "4c7318813220801a4b0a130b08d2172e1847d29fe8a76d826c5560f679e3aa45",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w3/expert_w3_TWO_BRANCH.npz",
+      "size_bytes": 3892174,
+      "expected_sha256": "5eea9b5939063f3b014577f65124be81df4d63bca058707b2b7732f63ec782d0",
+      "actual_sha256": "5eea9b5939063f3b014577f65124be81df4d63bca058707b2b7732f63ec782d0",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/lm_head/lm_head_TWO_BRANCH.npz",
+      "size_bytes": 8685592,
+      "expected_sha256": "7eb7f13f734313dfef0c2d37914966c72f8defe13f161cfdb6037d1403387c40",
+      "actual_sha256": "7eb7f13f734313dfef0c2d37914966c72f8defe13f161cfdb6037d1403387c40",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_q/attention_q_FP16_SVD.npz",
+      "size_bytes": 1100592,
+      "expected_sha256": "72ddde792a2263ea2d976f9b563512ced8a50bd242fee508c4a699fe44da34d1",
+      "actual_sha256": "72ddde792a2263ea2d976f9b563512ced8a50bd242fee508c4a699fe44da34d1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_k/attention_k_FP16_SVD.npz",
+      "size_bytes": 279340,
+      "expected_sha256": "2cc53db101e5a362b8ef15dbda20c53d79f2e913921258aab8347ece7b63d06b",
+      "actual_sha256": "2cc53db101e5a362b8ef15dbda20c53d79f2e913921258aab8347ece7b63d06b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_v/attention_v_FP16_SVD.npz",
+      "size_bytes": 279340,
+      "expected_sha256": "c0a05a4b7de161fd8b43891ed9fa8bbb702cdd0f6cbefd137d781492ebf0990a",
+      "actual_sha256": "c0a05a4b7de161fd8b43891ed9fa8bbb702cdd0f6cbefd137d781492ebf0990a",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_o/attention_o_FP16_SVD.npz",
+      "size_bytes": 1100592,
+      "expected_sha256": "156782f7ac6980375e67e3d3a49a3318ccaf924c335cfb5af9fd23b7c8b0924b",
+      "actual_sha256": "156782f7ac6980375e67e3d3a49a3318ccaf924c335cfb5af9fd23b7c8b0924b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w2/expert_w2_FP16_SVD.npz",
+      "size_bytes": 3873636,
+      "expected_sha256": "decac493891b431f1384676894270d5b2d7fd66889cdeb2ceeae92d3fb7b13af",
+      "actual_sha256": "decac493891b431f1384676894270d5b2d7fd66889cdeb2ceeae92d3fb7b13af",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w3/expert_w3_FP16_SVD.npz",
+      "size_bytes": 3873636,
+      "expected_sha256": "fc908183d56b758f1e351d4fccd6cb03722b96abb8d01cc5d08890838fa987b6",
+      "actual_sha256": "fc908183d56b758f1e351d4fccd6cb03722b96abb8d01cc5d08890838fa987b6",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/lm_head/lm_head_FP16_SVD.npz",
+      "size_bytes": 8666280,
+      "expected_sha256": "cb19ecf10575ff6e7660f7c6a98c2b4fc78110d8a398766368fded2cca51da6b",
+      "actual_sha256": "cb19ecf10575ff6e7660f7c6a98c2b4fc78110d8a398766368fded2cca51da6b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0007",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0007_TWO_BRANCH_RESIDUAL_COMPRESSION/EXP0007_TWO_BRANCH_BINARY_FACTORS.npz",
+      "size_bytes": 4028586,
+      "actual_sha256": "50fca9d26a34bce8601d153c8f8bedab3311428330e0a376ddbb594369bc2b52",
+      "status": "VERIFIED"
+    }
+  ],
+  "original_shards": [
+    {
+      "file": "pytorch_model-00001-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00001-of-00019.bin",
+      "size_bytes": 4892837185,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00002-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00002-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00003-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00003-of-00019.bin",
+      "size_bytes": 4983016209,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00004-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00004-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00005-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00005-of-00019.bin",
+      "size_bytes": 4983016161,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00006-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00006-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00007-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00007-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00008-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00008-of-00019.bin",
+      "size_bytes": 4983016185,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00009-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00009-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00010-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00010-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00011-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00011-of-00019.bin",
+      "size_bytes": 4983016149,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00012-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00012-of-00019.bin",
+      "size_bytes": 4983016149,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00013-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00013-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00014-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00014-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00015-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00015-of-00019.bin",
+      "size_bytes": 4983016185,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00016-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00016-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00017-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00017-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00018-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00018-of-00019.bin",
+      "size_bytes": 4983016161,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00019-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00019-of-00019.bin",
+      "size_bytes": 4221705063,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    }
+  ],
+  "github_commits": {
+    "EXP0007": "8e45ab8e43a979c69b7f4136586b0ddca5dc2788",
+    "EXP0008_INVENTORY": "9c2b33583e08240857dab5612063d8fdba40e90a",
+    "EXP0008_RESULTS": "7e8e3ccabedc9c4c8b8fded4f53453f407313c49",
+    "EXP0009": "ec4e805f13d86c92997a144d2a64c82cb6a49a2b",
+    "EXP0010_CENSUS": "0443085acab63a8f95d9bde6906bf3cc26a228ce",
+    "EXP0010_INVENTORY": "4e76c5424db9c286ab1dfe4f4ed6359fef3d960d",
+    "EXP0011": "a63ea7326ddd8d00773b54ae59b5f1006d6ffec4",
+    "EXP0012": "aea400aa8f014348da79fe4814c446d150819369"
+  },
+  "canonical_drive_root": "/content/drive/MyDrive/MOE-055",
+  "snapshot_directory": "/content/drive/MyDrive/MOE-055/10_Research_Archives/EXAM_PAUSE_20261225_220815_UTC",
+  "resume_document": "/content/drive/MyDrive/MOE-055/10_Research_Archives/EXAM_PAUSE_20261225_220815_UTC/RESUME_AFTER_EXAMS.md",
+  "master_notebook_archive": "/content/drive/MyDrive/MOE-055/10_Research_Archives/EXAM_PAUSE_20261225_220815_UTC/notebook/MOE055_MASTER_SESSION_ARCHIVE.ipynb",
+  "next_research_milestone": "Functional evaluation and teacher-offload feasibility pilot",
+  "do_not_redownload_source_model": true,
+  "do_not_change_055_bpw_goal": true
+}

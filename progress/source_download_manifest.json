@@ -21,9 +21,24 @@
       "filename": "eval_results.json",
       "size_bytes": 3,
       "verified": true
+    },
+    {
+      "filename": "generation_config.json",
+      "size_bytes": 125,
+      "verified": true
+    },
+    {
+      "filename": "pytorch_model-00001-of-00019.bin",
+      "size_bytes": 4892837185,
+      "verified": true
+    },
+    {
+      "filename": "pytorch_model-00002-of-00019.bin",
+      "size_bytes": 4983016125,
+      "verified": true
     }
   ],
   "status": "downloading",
-  "updated_at": "2026-12-25 19:51:07",
-  "downloaded_file_count": 3
+  "updated_at": "2026-12-25 19:52:44",
+  "downloaded_file_count": 6
 }

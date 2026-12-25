@@ -1,0 +1,42 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0006_FOUR_SCALE_FIXED",
+  "source_model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "source_tensor": "model.layers.0.block_sparse_moe.experts.0.w1.weight",
+  "shape": [
+    14336,
+    4096
+  ],
+  "parameters": 58720256,
+  "method": "SVD + joint ITQ + four magnitude scales + SmoothSign QAT",
+  "rank": 1728,
+  "itq_steps": 4,
+  "qat_steps_completed": 40,
+  "smoothsign_alpha": 100.0,
+  "optimizer": "Adam",
+  "factor_learning_rate": 2e-05,
+  "scale_learning_rate": 0.0001,
+  "initial_metrics": {
+    "relative_error": 0.7508535442422641,
+    "cosine_similarity": 0.6613733626252105,
+    "mse": 6.685971857223194e-05
+  },
+  "final_metrics": {
+    "relative_error": 0.7439058166396498,
+    "cosine_similarity": 0.6690886134476347,
+    "mse": 6.562812294370295e-05
+  },
+  "actual_stored_metrics": {
+    "relative_error": 0.74390563549093,
+    "cosine_similarity": 0.6690884957948152,
+    "mse": 6.562809098146058e-05
+  },
+  "logical_bpw": 0.5483747209821429,
+  "actual_serialized_bpw": 0.5486466544015067,
+  "artifact_bytes": 4027084,
+  "artifact_sha256": "1a19d52c782a39075750975593cabfd0e78a449a4ad89c89fa685d5052b04b23",
+  "checkpoint": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0006_RESUMABLE_TRAINING/EXP0006_RESUME_CHECKPOINT.pt",
+  "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0006_FOUR_SCALE_LITTLEBIT_REIMPLEMENTATION/EXP0006_FOUR_SCALE_FACTORS_FIXED.npz",
+  "whole_model_0_55_bpw_achieved": false,
+  "status": "single_matrix_experiment_completed"
+}

@@ -1,0 +1,65 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0001_BINARY_LOW_RANK_SVD_BASELINE",
+  "model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "tensor": "model.layers.0.block_sparse_moe.experts.0.w1.weight",
+  "shape": [
+    14336,
+    4096
+  ],
+  "parameters": 58720256,
+  "source_dtype": "bfloat16",
+  "gpu": "NVIDIA Tesla T4",
+  "svd_method": "torch.svd_lowrank",
+  "requested_rank": 512,
+  "svd_iterations": 2,
+  "target_bpw": 0.55,
+  "theoretical_max_rank_at_0_55_bpw": 1750,
+  "rank_results": [
+    {
+      "rank": 32,
+      "theoretical_bpw": 0.0101,
+      "svd_relative_error": 0.957817,
+      "binary_relative_error": 0.986366,
+      "binary_cosine_similarity": 0.16457
+    },
+    {
+      "rank": 64,
+      "theoretical_bpw": 0.0201,
+      "svd_relative_error": 0.927618,
+      "binary_relative_error": 0.975523,
+      "binary_cosine_similarity": 0.219899
+    },
+    {
+      "rank": 128,
+      "theoretical_bpw": 0.0402,
+      "svd_relative_error": 0.879904,
+      "binary_relative_error": 0.958255,
+      "binary_cosine_similarity": 0.285917
+    },
+    {
+      "rank": 256,
+      "theoretical_bpw": 0.0804,
+      "svd_relative_error": 0.808478,
+      "binary_relative_error": 0.932965,
+      "binary_cosine_similarity": 0.359968
+    },
+    {
+      "rank": 384,
+      "theoretical_bpw": 0.1206,
+      "svd_relative_error": 0.75411,
+      "binary_relative_error": 0.914632,
+      "binary_cosine_similarity": 0.404287
+    },
+    {
+      "rank": 512,
+      "theoretical_bpw": 0.1609,
+      "svd_relative_error": 0.711945,
+      "binary_relative_error": 0.901058,
+      "binary_cosine_similarity": 0.4337
+    }
+  ],
+  "status": "baseline_completed_github_sync_pending_from_colab_token_rotation",
+  "conclusion": "Naive signed randomized-SVD factors are not adequate. They provide a baseline only; no 0.55 BPW model or acceptable reconstruction has been achieved.",
+  "next_research_direction": "Test proper per-component scaling optimization, alternating binary factor updates, activation-weighted reconstruction, and compare against low-rank and blockwise quantization baselines."
+}

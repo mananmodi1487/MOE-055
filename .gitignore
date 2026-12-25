@@ -1,0 +1,15 @@
+
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.tmp
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+02_Original_Model_Checkpoints/
+03_Extracted_Model_Tensors/
+05_Compressed_Model_Checkpoints/
+06_Training_Artifacts/

@@ -1,0 +1,162 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0008",
+  "stage": "SOURCE_TENSOR_INVENTORY",
+  "created_utc": "2026-12-25T20:56:39Z",
+  "source_model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "pinned_revision": "61fe3409c6dad76cdbc1afcff546d2055a4755e9",
+  "source_model_directory": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b",
+  "checkpoint_index": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model.bin.index.json",
+  "indexed_tensor_count": 995,
+  "verified_tensor_count": 9,
+  "requested_tensor_categories": 9,
+  "missing_categories": [],
+  "exp0007_baseline_cross_check": {
+    "status": "VERIFIED",
+    "source_checkpoint_shape": [
+      14336,
+      4096
+    ],
+    "extracted_matrix_shape": [
+      14336,
+      4096
+    ],
+    "dtype": "torch.bfloat16",
+    "path": "/content/drive/MyDrive/MOE-055/03_Extracted_Model_Tensors/MOE055_L00_E00_W1_ORIGINAL_BF16.pt",
+    "file_bytes": 117442385
+  },
+  "tensors": {
+    "attention_q": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.self_attn.q_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 16777216,
+      "tensor_bytes": 33554432,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "attention_k": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.self_attn.k_proj.weight",
+      "shape": [
+        1024,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 4194304,
+      "tensor_bytes": 8388608,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "attention_v": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.self_attn.v_proj.weight",
+      "shape": [
+        1024,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 4194304,
+      "tensor_bytes": 8388608,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "attention_o": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.self_attn.o_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 16777216,
+      "tensor_bytes": 33554432,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "router_gate": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.block_sparse_moe.gate.weight",
+      "shape": [
+        8,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 32768,
+      "tensor_bytes": 65536,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "expert_w1": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.block_sparse_moe.experts.0.w1.weight",
+      "shape": [
+        14336,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 58720256,
+      "tensor_bytes": 117440512,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "expert_w2": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.block_sparse_moe.experts.0.w2.weight",
+      "shape": [
+        4096,
+        14336
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 58720256,
+      "tensor_bytes": 117440512,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "expert_w3": {
+      "status": "VERIFIED",
+      "key": "model.layers.0.block_sparse_moe.experts.0.w3.weight",
+      "shape": [
+        14336,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 58720256,
+      "tensor_bytes": 117440512,
+      "source_shard": "pytorch_model-00001-of-00019.bin",
+      "source_shard_bytes": 4892837185
+    },
+    "lm_head": {
+      "status": "VERIFIED",
+      "key": "lm_head.weight",
+      "shape": [
+        32002,
+        4096
+      ],
+      "dimensions": 2,
+      "dtype": "torch.bfloat16",
+      "parameters": 131080192,
+      "tensor_bytes": 262160384,
+      "source_shard": "pytorch_model-00019-of-00019.bin",
+      "source_shard_bytes": 4221705063
+    }
+  },
+  "execution_policy": {
+    "source_weights_modified": false,
+    "source_model_redownloaded": false,
+    "compression_performed": false
+  },
+  "readiness": "READY_FOR_EXP0008_COMPRESSION"
+}

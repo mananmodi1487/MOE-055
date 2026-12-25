@@ -1,0 +1,29 @@
+{
+  "project": "MOE-055",
+  "model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "revision": "61fe3409c6dad76cdbc1afcff546d2055a4755e9",
+  "github_repository": "https://github.com/mananmodi1487/MOE-055",
+  "huggingface_repository": "https://huggingface.co/wofyyyyyy/moe-055-dolphin-mixtral-8x7b-0.55bpw",
+  "expected_shards": 19,
+  "expected_tensor_bytes": 93405618176,
+  "completed_files": [
+    {
+      "filename": "added_tokens.json",
+      "size_bytes": 51,
+      "verified": true
+    },
+    {
+      "filename": "config.json",
+      "size_bytes": 787,
+      "verified": true
+    },
+    {
+      "filename": "eval_results.json",
+      "size_bytes": 3,
+      "verified": true
+    }
+  ],
+  "status": "downloading",
+  "updated_at": "2026-12-25 19:51:07",
+  "downloaded_file_count": 3
+}

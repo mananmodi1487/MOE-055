@@ -96,9 +96,24 @@
       "filename": "pytorch_model-00014-of-00019.bin",
       "size_bytes": 4899045759,
       "verified": true
+    },
+    {
+      "filename": "pytorch_model-00015-of-00019.bin",
+      "size_bytes": 4983016185,
+      "verified": true
+    },
+    {
+      "filename": "pytorch_model-00016-of-00019.bin",
+      "size_bytes": 4983016125,
+      "verified": true
+    },
+    {
+      "filename": "pytorch_model-00017-of-00019.bin",
+      "size_bytes": 4899045759,
+      "verified": true
     }
   ],
   "status": "downloading",
-  "updated_at": "2026-12-25 20:06:49",
-  "downloaded_file_count": 18
+  "updated_at": "2026-12-25 20:10:25",
+  "downloaded_file_count": 21
 }

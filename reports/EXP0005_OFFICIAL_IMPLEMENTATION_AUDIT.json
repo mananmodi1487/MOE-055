@@ -1,0 +1,740 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0005",
+  "upstream_repository": "https://github.com/SamsungLabs/LittleBit.git",
+  "upstream_commit": "b6acb8ef8159e4a394c43edaac54134b653435d9",
+  "license": "CC BY-NC 4.0",
+  "supported_models_section": "LittleBit supports these model families:\n\n- OPT\n- Llama, Llama 2, and Llama 3\n- Phi-4\n- Qwen2.5, QwQ, and Qwen3\n- Gemma 2 and Gemma 3\n\n---",
+  "python_source_files": [
+    "eval.py",
+    "main.py",
+    "utils/misc.py",
+    "utils/utils.py",
+    "utils/datautils.py",
+    "utils/kd_utils.py",
+    "tests/test_remote_code_opt_in.py",
+    "tests/test_teacher_offload.py",
+    "tests/test_torch_load_safe.py",
+    "tests/test_split_dim_cap.py",
+    "tests/test_loader_strict.py",
+    "tests/test_train_save.py",
+    "tests/test_hub_save.py",
+    "tests/test_eval_seqlen.py",
+    "tests/test_transformers_v5_compat.py",
+    "tests/test_kd_trainer.py",
+    "tests/test_eval_data.py",
+    "tests/test_resume_checkpoint.py",
+    "quantization/__init__.py",
+    "quantization/hub.py",
+    "quantization/utils/quant_util.py",
+    "quantization/utils/__init__.py",
+    "quantization/utils/binary_packer.py",
+    "quantization/modules/attention.py",
+    "quantization/modules/__init__.py",
+    "quantization/modules/littlebit.py",
+    "quantization/functions/__init__.py",
+    "quantization/functions/binary.py"
+  ],
+  "component_matches": {
+    "eval.py": [
+      {
+        "line": 159,
+        "component": "residual"
+      },
+      {
+        "line": 159,
+        "component": "use_itq"
+      },
+      {
+        "line": 159,
+        "component": "eff_bit"
+      },
+      {
+        "line": 229,
+        "component": "residual"
+      },
+      {
+        "line": 231,
+        "component": "eff_bit"
+      },
+      {
+        "line": 233,
+        "component": "use_itq"
+      }
+    ],
+    "main.py": [
+      {
+        "line": 100,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 102,
+        "component": "residual"
+      },
+      {
+        "line": 104,
+        "component": "eff_bit"
+      },
+      {
+        "line": 108,
+        "component": "use_itq"
+      },
+      {
+        "line": 352,
+        "component": "eff_bit"
+      },
+      {
+        "line": 354,
+        "component": "residual"
+      },
+      {
+        "line": 357,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 358,
+        "component": "use_itq"
+      }
+    ],
+    "utils/kd_utils.py": [
+      {
+        "line": 66,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 68,
+        "component": "LittleBitLinear"
+      }
+    ],
+    "tests/test_split_dim_cap.py": [
+      {
+        "line": 22,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 25,
+        "component": "residual"
+      },
+      {
+        "line": 25,
+        "component": "use_itq"
+      },
+      {
+        "line": 25,
+        "component": "eff_bit"
+      },
+      {
+        "line": 29,
+        "component": "residual"
+      },
+      {
+        "line": 29,
+        "component": "eff_bit"
+      },
+      {
+        "line": 32,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 33,
+        "component": "residual"
+      },
+      {
+        "line": 33,
+        "component": "eff_bit"
+      },
+      {
+        "line": 38,
+        "component": "residual"
+      },
+      {
+        "line": 39,
+        "component": "residual"
+      },
+      {
+        "line": 41,
+        "component": "residual"
+      },
+      {
+        "line": 41,
+        "component": "eff_bit"
+      },
+      {
+        "line": 46,
+        "component": "residual"
+      },
+      {
+        "line": 46,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 46,
+        "component": "eff_bit"
+      },
+      {
+        "line": 50,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 54,
+        "component": "eff_bit"
+      },
+      {
+        "line": 59,
+        "component": "residual"
+      },
+      {
+        "line": 64,
+        "component": "residual"
+      },
+      {
+        "line": 64,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 65,
+        "component": "residual"
+      },
+      {
+        "line": 66,
+        "component": "residual"
+      },
+      {
+        "line": 66,
+        "component": "use_itq"
+      },
+      {
+        "line": 66,
+        "component": "eff_bit"
+      },
+      {
+        "line": 91,
+        "component": "residual"
+      },
+      {
+        "line": 92,
+        "component": "residual"
+      },
+      {
+        "line": 93,
+        "component": "residual"
+      },
+      {
+        "line": 101,
+        "component": "residual"
+      }
+    ],
+    "tests/test_loader_strict.py": [
+      {
+        "line": 23,
+        "component": "residual"
+      },
+      {
+        "line": 23,
+        "component": "use_itq"
+      },
+      {
+        "line": 23,
+        "component": "eff_bit"
+      },
+      {
+        "line": 33,
+        "component": "residual"
+      },
+      {
+        "line": 33,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 34,
+        "component": "use_itq"
+      },
+      {
+        "line": 34,
+        "component": "eff_bit"
+      },
+      {
+        "line": 128,
+        "component": "use_itq"
+      },
+      {
+        "line": 130,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 136,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 144,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 157,
+        "component": "eff_bit"
+      },
+      {
+        "line": 160,
+        "component": "eff_bit"
+      },
+      {
+        "line": 162,
+        "component": "eff_bit"
+      },
+      {
+        "line": 166,
+        "component": "eff_bit"
+      },
+      {
+        "line": 167,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 175,
+        "component": "eff_bit"
+      },
+      {
+        "line": 176,
+        "component": "eff_bit"
+      }
+    ],
+    "tests/test_train_save.py": [
+      {
+        "line": 22,
+        "component": "residual"
+      },
+      {
+        "line": 22,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 22,
+        "component": "eff_bit"
+      },
+      {
+        "line": 23,
+        "component": "use_itq"
+      },
+      {
+        "line": 57,
+        "component": "eff_bit"
+      },
+      {
+        "line": 101,
+        "component": "eff_bit"
+      }
+    ],
+    "tests/test_hub_save.py": [
+      {
+        "line": 27,
+        "component": "residual"
+      },
+      {
+        "line": 27,
+        "component": "use_itq"
+      },
+      {
+        "line": 27,
+        "component": "eff_bit"
+      },
+      {
+        "line": 38,
+        "component": "residual"
+      },
+      {
+        "line": 38,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 39,
+        "component": "use_itq"
+      },
+      {
+        "line": 39,
+        "component": "eff_bit"
+      },
+      {
+        "line": 72,
+        "component": "eff_bit"
+      },
+      {
+        "line": 73,
+        "component": "eff_bit"
+      }
+    ],
+    "tests/test_transformers_v5_compat.py": [
+      {
+        "line": 131,
+        "component": "residual"
+      },
+      {
+        "line": 131,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 132,
+        "component": "use_itq"
+      },
+      {
+        "line": 132,
+        "component": "eff_bit"
+      }
+    ],
+    "tests/test_resume_checkpoint.py": [
+      {
+        "line": 19,
+        "component": "residual"
+      },
+      {
+        "line": 19,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 20,
+        "component": "use_itq"
+      },
+      {
+        "line": 20,
+        "component": "eff_bit"
+      }
+    ],
+    "quantization/hub.py": [
+      {
+        "line": 37,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 145,
+        "component": "eff_bit"
+      },
+      {
+        "line": 147,
+        "component": "residual"
+      },
+      {
+        "line": 150,
+        "component": "use_itq"
+      },
+      {
+        "line": 152,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 334,
+        "component": "eff_bit"
+      },
+      {
+        "line": 336,
+        "component": "residual"
+      },
+      {
+        "line": 339,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 340,
+        "component": "use_itq"
+      },
+      {
+        "line": 387,
+        "component": "eff_bit"
+      },
+      {
+        "line": 389,
+        "component": "residual"
+      }
+    ],
+    "quantization/utils/quant_util.py": [
+      {
+        "line": 18,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 49,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 50,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 124,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 132,
+        "component": "residual"
+      },
+      {
+        "line": 134,
+        "component": "eff_bit"
+      },
+      {
+        "line": 136,
+        "component": "use_itq"
+      },
+      {
+        "line": 366,
+        "component": "eff_bit"
+      },
+      {
+        "line": 383,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 384,
+        "component": "eff_bit"
+      },
+      {
+        "line": 386,
+        "component": "residual"
+      },
+      {
+        "line": 391,
+        "component": "use_itq"
+      },
+      {
+        "line": 462,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 468,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 496,
+        "component": "LittleBitLinear"
+      }
+    ],
+    "quantization/modules/__init__.py": [
+      {
+        "line": 1,
+        "component": "LittleBitLinear"
+      }
+    ],
+    "quantization/modules/littlebit.py": [
+      {
+        "line": 12,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 15,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 34,
+        "component": "eff_bit"
+      },
+      {
+        "line": 35,
+        "component": "residual"
+      },
+      {
+        "line": 38,
+        "component": "use_itq"
+      },
+      {
+        "line": 44,
+        "component": "residual"
+      },
+      {
+        "line": 45,
+        "component": "use_itq"
+      },
+      {
+        "line": 53,
+        "component": "eff_bit"
+      },
+      {
+        "line": 57,
+        "component": "residual"
+      },
+      {
+        "line": 57,
+        "component": "eff_bit"
+      },
+      {
+        "line": 68,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 69,
+        "component": "eff_bit"
+      },
+      {
+        "line": 73,
+        "component": "residual"
+      },
+      {
+        "line": 73,
+        "component": "eff_bit"
+      },
+      {
+        "line": 74,
+        "component": "eff_bit"
+      },
+      {
+        "line": 76,
+        "component": "eff_bit"
+      },
+      {
+        "line": 84,
+        "component": "residual"
+      },
+      {
+        "line": 84,
+        "component": "eff_bit"
+      },
+      {
+        "line": 86,
+        "component": "eff_bit"
+      },
+      {
+        "line": 90,
+        "component": "residual"
+      },
+      {
+        "line": 91,
+        "component": "eff_bit"
+      },
+      {
+        "line": 94,
+        "component": "eff_bit"
+      },
+      {
+        "line": 117,
+        "component": "residual"
+      },
+      {
+        "line": 117,
+        "component": "eff_bit"
+      },
+      {
+        "line": 122,
+        "component": "residual"
+      },
+      {
+        "line": 140,
+        "component": "residual"
+      },
+      {
+        "line": 141,
+        "component": "residual"
+      },
+      {
+        "line": 151,
+        "component": "residual"
+      },
+      {
+        "line": 201,
+        "component": "eff_bit"
+      },
+      {
+        "line": 202,
+        "component": "eff_bit"
+      },
+      {
+        "line": 203,
+        "component": "residual"
+      },
+      {
+        "line": 226,
+        "component": "residual"
+      },
+      {
+        "line": 227,
+        "component": "residual"
+      },
+      {
+        "line": 258,
+        "component": "residual"
+      },
+      {
+        "line": 259,
+        "component": "residual"
+      },
+      {
+        "line": 275,
+        "component": "residual"
+      },
+      {
+        "line": 280,
+        "component": "residual"
+      },
+      {
+        "line": 282,
+        "component": "residual"
+      },
+      {
+        "line": 354,
+        "component": "use_itq"
+      },
+      {
+        "line": 411,
+        "component": "residual"
+      },
+      {
+        "line": 426,
+        "component": "residual"
+      },
+      {
+        "line": 462,
+        "component": "residual"
+      },
+      {
+        "line": 463,
+        "component": "residual"
+      },
+      {
+        "line": 473,
+        "component": "LittleBitLinear"
+      },
+      {
+        "line": 488,
+        "component": "eff_bit"
+      },
+      {
+        "line": 489,
+        "component": "eff_bit"
+      },
+      {
+        "line": 493,
+        "component": "eff_bit"
+      },
+      {
+        "line": 494,
+        "component": "eff_bit"
+      },
+      {
+        "line": 502,
+        "component": "eff_bit"
+      }
+    ],
+    "quantization/functions/__init__.py": [
+      {
+        "line": 1,
+        "component": "SmoothSign"
+      }
+    ],
+    "quantization/functions/binary.py": [
+      {
+        "line": 38,
+        "component": "SmoothSign"
+      },
+      {
+        "line": 54,
+        "component": "SmoothSign"
+      }
+    ]
+  },
+  "identified_components": [
+    "LittleBitLinear",
+    "SmoothSign",
+    "eff_bit",
+    "residual",
+    "use_itq"
+  ],
+  "mixtral_support_listed": false,
+  "next_objective": "Implement and validate architecture-compatible LittleBit initialization and residual compensation.",
+  "status": "upstream_audit_completed"
+}

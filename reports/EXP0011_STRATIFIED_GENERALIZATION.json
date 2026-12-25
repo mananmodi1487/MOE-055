@@ -1,0 +1,823 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0011",
+  "stage": "STRATIFIED_LAYER_EXPERT_GENERALIZATION",
+  "created_utc": "2026-12-25T21:57:36Z",
+  "source_model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "pinned_revision": "61fe3409c6dad76cdbc1afcff546d2055a4755e9",
+  "layers_sampled": [
+    15,
+    31
+  ],
+  "experts_sampled": [
+    0,
+    7
+  ],
+  "requested_matrix_count": 21,
+  "completed_count": 21,
+  "failed_or_review_count": 0,
+  "training_steps": 30,
+  "target_logical_bpw": 0.53,
+  "strict_actual_bpw_limit": 0.55,
+  "results": [
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_ATTENTION_Q",
+      "source_key": "model.layers.15.self_attn.q_proj.weight",
+      "layer": 15,
+      "expert": null,
+      "category": "attention_q",
+      "shape": [
+        4096,
+        4096
+      ],
+      "parameters": 16777216,
+      "source_sha256": "f060fe49b753cacbbfd80ee9fa754a9ba7716ddc0121d7936d7ae94000055967",
+      "rank_per_branch": 524,
+      "logical_bpw": 0.5293426513671875,
+      "actual_bytes": 1115898,
+      "actual_serialized_bpw": 0.5321016311645508,
+      "artifact_sha256": "53247ef994511220c4cb4b745582f2680216ae18e9f9e803245630744d06c04e",
+      "initial_metrics": {
+        "relative_error": 0.7052709330696011,
+        "cosine_similarity": 0.7089465645512063,
+        "mse": 5.159590617791414e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7048185103078045,
+        "cosine_similarity": 0.7093885888209912,
+        "mse": 5.152973111213942e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7048185263252421,
+        "cosine_similarity": 0.7093885749221839,
+        "mse": 5.1529733454229616e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_Q/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_Q/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_ATTENTION_K",
+      "source_key": "model.layers.15.self_attn.k_proj.weight",
+      "layer": 15,
+      "expert": null,
+      "category": "attention_k",
+      "shape": [
+        1024,
+        4096
+      ],
+      "parameters": 4194304,
+      "source_sha256": "8fbddfd500a4416a12c1ae5bda6aa3de5dd48e9d936c37eb8dca480eb9585fcc",
+      "rank_per_branch": 199,
+      "logical_bpw": 0.5279388427734375,
+      "actual_bytes": 282582,
+      "actual_serialized_bpw": 0.5389823913574219,
+      "artifact_sha256": "1ed5a4d71307674e7766f50180cf1ba6c79685d050fe510b5cfc44b67ef7537a",
+      "initial_metrics": {
+        "relative_error": 0.7244046700108155,
+        "cosine_similarity": 0.6893891955126377,
+        "mse": 4.3835139857768016e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7230434030880453,
+        "cosine_similarity": 0.6908026964222448,
+        "mse": 4.367054881453606e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7230437305694947,
+        "cosine_similarity": 0.6908023493301753,
+        "mse": 4.367058837315121e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_K/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_K/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_ATTENTION_V",
+      "source_key": "model.layers.15.self_attn.v_proj.weight",
+      "layer": 15,
+      "expert": null,
+      "category": "attention_v",
+      "shape": [
+        1024,
+        4096
+      ],
+      "parameters": 4194304,
+      "source_sha256": "8c075c9042c6f3d1d8e3716885c16a36f8d5e6b259924c8842eac170b3969038",
+      "rank_per_branch": 199,
+      "logical_bpw": 0.5279388427734375,
+      "actual_bytes": 282586,
+      "actual_serialized_bpw": 0.5389900207519531,
+      "artifact_sha256": "3529bab8f2b29ed4c8a7a5f6ccff2e197d9b830af31aadc2d9bb3b5756a0feeb",
+      "initial_metrics": {
+        "relative_error": 0.8371069291745814,
+        "cosine_similarity": 0.5471701587397082,
+        "mse": 0.00010157393106045786
+      },
+      "final_metrics": {
+        "relative_error": 0.8353997156639609,
+        "cosine_similarity": 0.5496716981335698,
+        "mse": 0.00010116004949996378
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8353997440243534,
+        "cosine_similarity": 0.5496717557115286,
+        "mse": 0.00010116005636838548
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_V/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_V/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_ATTENTION_O",
+      "source_key": "model.layers.15.self_attn.o_proj.weight",
+      "layer": 15,
+      "expert": null,
+      "category": "attention_o",
+      "shape": [
+        4096,
+        4096
+      ],
+      "parameters": 16777216,
+      "source_sha256": "a5540dfe62c795065f8a7da64367120fd3fc3d8e80aa3d3b2c5785e6d0d6b197",
+      "rank_per_branch": 524,
+      "logical_bpw": 0.5293426513671875,
+      "actual_bytes": 1115898,
+      "actual_serialized_bpw": 0.5321016311645508,
+      "artifact_sha256": "da405335fa1adb58d844ebbda2e30b780900b50ad0f728b31fcb55332c5565da",
+      "initial_metrics": {
+        "relative_error": 0.7724149529560332,
+        "cosine_similarity": 0.6351299865994945,
+        "mse": 7.389382524791088e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7718749663730959,
+        "cosine_similarity": 0.6357789645622804,
+        "mse": 7.379054468184232e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7718744881273351,
+        "cosine_similarity": 0.6357795058735606,
+        "mse": 7.379045324215119e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_O/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_O/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_ATTENTION_Q",
+      "source_key": "model.layers.31.self_attn.q_proj.weight",
+      "layer": 31,
+      "expert": null,
+      "category": "attention_q",
+      "shape": [
+        4096,
+        4096
+      ],
+      "parameters": 16777216,
+      "source_sha256": "8677a717d44afcf27808fd3d57bcb1c5622b340d29e8167dcefb7c9e22b91ee7",
+      "rank_per_branch": 524,
+      "logical_bpw": 0.5293426513671875,
+      "actual_bytes": 1115906,
+      "actual_serialized_bpw": 0.5321054458618164,
+      "artifact_sha256": "f3557caeef066e0998aeda0fb2b91f8a506cddbcdbf010f82e79a95943fbae73",
+      "initial_metrics": {
+        "relative_error": 0.7164904148144244,
+        "cosine_similarity": 0.6976010896429437,
+        "mse": 2.7928606762675874e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7161741231014904,
+        "cosine_similarity": 0.6979248066410788,
+        "mse": 2.7903954270709104e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.716174241050426,
+        "cosine_similarity": 0.6979247133052834,
+        "mse": 2.7903963461887257e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_Q/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_Q/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_ATTENTION_K",
+      "source_key": "model.layers.31.self_attn.k_proj.weight",
+      "layer": 31,
+      "expert": null,
+      "category": "attention_k",
+      "shape": [
+        1024,
+        4096
+      ],
+      "parameters": 4194304,
+      "source_sha256": "7b9241b36763c39f311c5a35d426fb9f4c97847b2d474d0f6f323a816e19007d",
+      "rank_per_branch": 199,
+      "logical_bpw": 0.5279388427734375,
+      "actual_bytes": 282582,
+      "actual_serialized_bpw": 0.5389823913574219,
+      "artifact_sha256": "b42821fd873d55985fae06ca457ffc3fec52d3cdb8afe92f3614b5a9960d7455",
+      "initial_metrics": {
+        "relative_error": 0.7380858177769704,
+        "cosine_similarity": 0.6747210881726992,
+        "mse": 1.3495490916216576e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7375382931938548,
+        "cosine_similarity": 0.6753080300679137,
+        "mse": 1.347547597438942e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7375381898943602,
+        "cosine_similarity": 0.6753081643532407,
+        "mse": 1.3475472199643694e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_K/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_K/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_ATTENTION_V",
+      "source_key": "model.layers.31.self_attn.v_proj.weight",
+      "layer": 31,
+      "expert": null,
+      "category": "attention_v",
+      "shape": [
+        1024,
+        4096
+      ],
+      "parameters": 4194304,
+      "source_sha256": "6bd37386a6130695ffbeb07dcaf57fb595a1e3fbe8980d1d3712ad982c347346",
+      "rank_per_branch": 199,
+      "logical_bpw": 0.5279388427734375,
+      "actual_bytes": 282578,
+      "actual_serialized_bpw": 0.5389747619628906,
+      "artifact_sha256": "915e2072eb941e46e639f08668aa9454d75f030df08bf2ab5ebfeba0d59bcaad",
+      "initial_metrics": {
+        "relative_error": 0.8092546547739912,
+        "cosine_similarity": 0.5874641361472819,
+        "mse": 0.00027739583115176807
+      },
+      "final_metrics": {
+        "relative_error": 0.8064967615578627,
+        "cosine_similarity": 0.591240517724938,
+        "mse": 0.0002755083548410431
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8064967429535874,
+        "cosine_similarity": 0.59124061727343,
+        "mse": 0.0002755083421301844
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_V/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_V/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_ATTENTION_O",
+      "source_key": "model.layers.31.self_attn.o_proj.weight",
+      "layer": 31,
+      "expert": null,
+      "category": "attention_o",
+      "shape": [
+        4096,
+        4096
+      ],
+      "parameters": 16777216,
+      "source_sha256": "e034a903ca6d7611b2f0e69b5e2d9fdc746a78b3ce6cd3084eec98912cbda1b5",
+      "rank_per_branch": 524,
+      "logical_bpw": 0.5293426513671875,
+      "actual_bytes": 1115902,
+      "actual_serialized_bpw": 0.5321035385131836,
+      "artifact_sha256": "10ff66ef1376572ddb83a79892b3974af43a36dc6a82edd8013f964dffe04bad",
+      "initial_metrics": {
+        "relative_error": 0.7187393894846379,
+        "cosine_similarity": 0.695455442708182,
+        "mse": 0.00010829205076168759
+      },
+      "final_metrics": {
+        "relative_error": 0.7168075877900393,
+        "cosine_similarity": 0.6972918795892435,
+        "mse": 0.00010771070616920961
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7168060023106707,
+        "cosine_similarity": 0.6972934122053013,
+        "mse": 0.00010771022968732955
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_O/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_O/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_E00_W1",
+      "source_key": "model.layers.15.block_sparse_moe.experts.0.w1.weight",
+      "layer": 15,
+      "expert": 0,
+      "category": "expert_w1",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "efcf4a99d6d7892a5a7a0a433a3f57e9d960ae7da91c462c12cd98dd9650c3ad",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892346,
+      "actual_serialized_bpw": 0.530290058680943,
+      "artifact_sha256": "45f97c8353a01147ce354c3a6315f1cdb0ac46fe9c1187fc83dc79fcf8a2ae0d",
+      "initial_metrics": {
+        "relative_error": 0.8037253961043425,
+        "cosine_similarity": 0.5950187466013692,
+        "mse": 7.757374449207808e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8035239046364028,
+        "cosine_similarity": 0.5952840225485603,
+        "mse": 7.753485437245605e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.803523978997614,
+        "cosine_similarity": 0.5952839289562752,
+        "mse": 7.75348687232076e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W1/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E00_W1/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_E00_W2",
+      "source_key": "model.layers.15.block_sparse_moe.experts.0.w2.weight",
+      "layer": 15,
+      "expert": 0,
+      "category": "expert_w2",
+      "shape": [
+        4096,
+        14336
+      ],
+      "parameters": 58720256,
+      "source_sha256": "64da4bc83dacd23bca7196de16a3b69a0fe795208cc46eca756be810e1ba06a4",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892346,
+      "actual_serialized_bpw": 0.530290058680943,
+      "artifact_sha256": "e3fe1d128e19da076ace6ca9593779944fcca01afa61c706ad912a79255704fd",
+      "initial_metrics": {
+        "relative_error": 0.8114697257648458,
+        "cosine_similarity": 0.5844218380870154,
+        "mse": 8.693012677617355e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8112560721839016,
+        "cosine_similarity": 0.5847066446126697,
+        "mse": 8.688435676840951e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8112563380065428,
+        "cosine_similarity": 0.5847062546353654,
+        "mse": 8.68844137068628e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W2/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E00_W2/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_E00_W3",
+      "source_key": "model.layers.15.block_sparse_moe.experts.0.w3.weight",
+      "layer": 15,
+      "expert": 0,
+      "category": "expert_w3",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "140eb42ffb1c38b01e90cf643cd298e0247a4df07c788011fd30cc3cdfeff873",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892342,
+      "actual_serialized_bpw": 0.5302895137241909,
+      "artifact_sha256": "435de996017fdb686fcb746cbc451ad61240ffce4abe270d8c1d2ccdd3ce04a1",
+      "initial_metrics": {
+        "relative_error": 0.8151655849435091,
+        "cosine_similarity": 0.5792522422103539,
+        "mse": 9.016924026438685e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8149779510897595,
+        "cosine_similarity": 0.5795054887372065,
+        "mse": 9.01277349428228e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8149779970921062,
+        "cosine_similarity": 0.5795054253847606,
+        "mse": 9.012774511754573e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W3/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E00_W3/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_E07_W1",
+      "source_key": "model.layers.15.block_sparse_moe.experts.7.w1.weight",
+      "layer": 15,
+      "expert": 7,
+      "category": "expert_w1",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "595d4cf629a09af47026bfe95ff078af0372374a265faf8ce42b91ea61f08031",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892338,
+      "actual_serialized_bpw": 0.5302889687674386,
+      "artifact_sha256": "8aa2c1bbc62da11cd4279b57aa2921318df16d0dc9aa68287a309935fac88f38",
+      "initial_metrics": {
+        "relative_error": 0.801995193708511,
+        "cosine_similarity": 0.5973558725992147,
+        "mse": 7.658763524367852e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.801779082357904,
+        "cosine_similarity": 0.5976360227809275,
+        "mse": 7.654636510294647e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8017793568163758,
+        "cosine_similarity": 0.5976356922059557,
+        "mse": 7.654641750840939e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W1/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E07_W1/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_E07_W2",
+      "source_key": "model.layers.15.block_sparse_moe.experts.7.w2.weight",
+      "layer": 15,
+      "expert": 7,
+      "category": "expert_w2",
+      "shape": [
+        4096,
+        14336
+      ],
+      "parameters": 58720256,
+      "source_sha256": "8706b4afcdda8f7de4e1b6fdc784b59e5202516bb54dfaa543e25d5de3d48416",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892334,
+      "actual_serialized_bpw": 0.5302884238106864,
+      "artifact_sha256": "5ddd1243fe5469bbcc4136c44d4b1a693a35431f32c585483f51ef2e77ef5b50",
+      "initial_metrics": {
+        "relative_error": 0.8119693734296889,
+        "cosine_similarity": 0.583728335368715,
+        "mse": 8.656488527888777e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8117668815997348,
+        "cosine_similarity": 0.5839975755405893,
+        "mse": 8.6521714940398e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8117668092932583,
+        "cosine_similarity": 0.5839976723582679,
+        "mse": 8.652169952690872e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W2/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E07_W2/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L15_E07_W3",
+      "source_key": "model.layers.15.block_sparse_moe.experts.7.w3.weight",
+      "layer": 15,
+      "expert": 7,
+      "category": "expert_w3",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "055ec9673c079bbad0b99e72e97f329150f48474bfd2aa9a6e1294bcf9b33857",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892342,
+      "actual_serialized_bpw": 0.5302895137241909,
+      "artifact_sha256": "9ea764a8ec12d4d7ea8c2d5aa7c3a68e2efe7b3d8e054eccf4b70c7ab765be6b",
+      "initial_metrics": {
+        "relative_error": 0.8143817624739635,
+        "cosine_similarity": 0.5803529600057954,
+        "mse": 8.928173258406805e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8141928052975337,
+        "cosine_similarity": 0.5806080887547769,
+        "mse": 8.92403061482354e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8141928584342428,
+        "cosine_similarity": 0.5806080289096603,
+        "mse": 8.924031779642564e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W3/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E07_W3/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_E00_W1",
+      "source_key": "model.layers.31.block_sparse_moe.experts.0.w1.weight",
+      "layer": 31,
+      "expert": 0,
+      "category": "expert_w1",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "3b0ee30380310b79aae3e749708d0301819b8441d85efaa263af8e5a10b8d625",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892346,
+      "actual_serialized_bpw": 0.530290058680943,
+      "artifact_sha256": "ec9e42a99a170818105f7668c3ad67877a72d7c8a6169028b1ea9325e39fdbb1",
+      "initial_metrics": {
+        "relative_error": 0.8213825861603663,
+        "cosine_similarity": 0.5704746868204139,
+        "mse": 9.506075915658807e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8211307181156983,
+        "cosine_similarity": 0.5707873397280496,
+        "mse": 9.500246939724318e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8211307321210385,
+        "cosine_similarity": 0.5707872951943392,
+        "mse": 9.500247263799861e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W1/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E00_W1/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_E00_W2",
+      "source_key": "model.layers.31.block_sparse_moe.experts.0.w2.weight",
+      "layer": 31,
+      "expert": 0,
+      "category": "expert_w2",
+      "shape": [
+        4096,
+        14336
+      ],
+      "parameters": 58720256,
+      "source_sha256": "3cc42ecb694aac2393ce1691726fa7d0f81a49b4aed47c7851a2e755b1cb17f8",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892342,
+      "actual_serialized_bpw": 0.5302895137241909,
+      "artifact_sha256": "06db6bca389216104bdfca4c8ca9b3e850f24d04d453d71c6365bd68c5eb74bc",
+      "initial_metrics": {
+        "relative_error": 0.7777774669415483,
+        "cosine_similarity": 0.628545630329808,
+        "mse": 7.858272877574795e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7774951982017552,
+        "cosine_similarity": 0.6288927480813177,
+        "mse": 7.852570109430862e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7774948674960591,
+        "cosine_similarity": 0.6288931589063135,
+        "mse": 7.852563429288997e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W2/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E00_W2/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_E00_W3",
+      "source_key": "model.layers.31.block_sparse_moe.experts.0.w3.weight",
+      "layer": 31,
+      "expert": 0,
+      "category": "expert_w3",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "3601b6badec7e7407bcbe010053e7234b80123088426d811bc7278e26dda2f33",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892342,
+      "actual_serialized_bpw": 0.5302895137241909,
+      "artifact_sha256": "3afbbf81a46832b60730ba2c1192678d6491e497b77f9b15e858ea1bde9955fd",
+      "initial_metrics": {
+        "relative_error": 0.8192298673904826,
+        "cosine_similarity": 0.5735858240054982,
+        "mse": 0.0001066287524508904
+      },
+      "final_metrics": {
+        "relative_error": 0.818919869844038,
+        "cosine_similarity": 0.5739652692264624,
+        "mse": 0.0001065480708278291
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8189197097598553,
+        "cosine_similarity": 0.573965389890931,
+        "mse": 0.00010654802917135013
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W3/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E00_W3/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_E07_W1",
+      "source_key": "model.layers.31.block_sparse_moe.experts.7.w1.weight",
+      "layer": 31,
+      "expert": 7,
+      "category": "expert_w1",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "a1a7f38c0896b99aa417dae03f1d5b90be7bc43258f2b2274776e08de687912e",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892346,
+      "actual_serialized_bpw": 0.530290058680943,
+      "artifact_sha256": "8452fc1f81fffb8c296f27d3aa6d2d123065615936431bc9824c71bac1bfebb2",
+      "initial_metrics": {
+        "relative_error": 0.8229624615487632,
+        "cosine_similarity": 0.5682021916709542,
+        "mse": 9.688019620106761e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8226949731001812,
+        "cosine_similarity": 0.5685357902479427,
+        "mse": 9.681722826970321e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8226950057944293,
+        "cosine_similarity": 0.5685358101795622,
+        "mse": 9.6817235964819e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W1/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E07_W1/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_E07_W2",
+      "source_key": "model.layers.31.block_sparse_moe.experts.7.w2.weight",
+      "layer": 31,
+      "expert": 7,
+      "category": "expert_w2",
+      "shape": [
+        4096,
+        14336
+      ],
+      "parameters": 58720256,
+      "source_sha256": "8da8c0f3d884175e41ae305a1ac99952eca1bce56bc72215e9436c1587782558",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892346,
+      "actual_serialized_bpw": 0.530290058680943,
+      "artifact_sha256": "3936dce6d317c38340a731d74ff1d3fd00b4edb2c3325a0a7cc76b9402ec15db",
+      "initial_metrics": {
+        "relative_error": 0.8084327626845141,
+        "cosine_similarity": 0.5886972954038352,
+        "mse": 8.626202019443442e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8080746931840386,
+        "cosine_similarity": 0.5891325657521581,
+        "mse": 8.618562309742407e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.808074232985308,
+        "cosine_similarity": 0.5891331563646272,
+        "mse": 8.618552493198621e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W2/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E07_W2/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "L31_E07_W3",
+      "source_key": "model.layers.31.block_sparse_moe.experts.7.w3.weight",
+      "layer": 31,
+      "expert": 7,
+      "category": "expert_w3",
+      "shape": [
+        14336,
+        4096
+      ],
+      "parameters": 58720256,
+      "source_sha256": "5d4b0400926cee4ef470e4f3ccd4eed49046000adc1e4f3eb7127950cc2d878a",
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "actual_bytes": 3892350,
+      "actual_serialized_bpw": 0.5302906036376953,
+      "artifact_sha256": "cac8c64c74efc311cfcac0f09904f0ee9f54af30bfd6c6d2ce40046fddde48e5",
+      "initial_metrics": {
+        "relative_error": 0.8186815837808827,
+        "cosine_similarity": 0.5743561014701732,
+        "mse": 0.00010375649481875855
+      },
+      "final_metrics": {
+        "relative_error": 0.8184063585774509,
+        "cosine_similarity": 0.5746919033386372,
+        "mse": 0.0001036867446181937
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8184064576309786,
+        "cosine_similarity": 0.5746918127238926,
+        "mse": 0.00010368676971706629
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W3/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E07_W3/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "sample_id": "TOKEN_EMBEDDINGS",
+      "source_key": "model.embed_tokens.weight",
+      "layer": null,
+      "expert": null,
+      "category": "token_embeddings",
+      "shape": [
+        32002,
+        4096
+      ],
+      "parameters": 131080192,
+      "source_sha256": "faab18be90cb39b03633d9c6b62f798c13aa2688d50e0bae4edd23adb95b42e7",
+      "rank_per_branch": 945,
+      "logical_bpw": 0.5297584245222955,
+      "actual_bytes": 8685880,
+      "actual_serialized_bpw": 0.5301109110368102,
+      "artifact_sha256": "0ba5e5ae7667008abbc9d87d019ecdf69ca105c388ea860bb81e441a4f6f4a64",
+      "initial_metrics": {
+        "relative_error": 0.7837198619728362,
+        "cosine_similarity": 0.6211614061081424,
+        "mse": 0.00010131642120149884
+      },
+      "final_metrics": {
+        "relative_error": 0.7834372642406658,
+        "cosine_similarity": 0.6214963527367527,
+        "mse": 0.00010124336798400857
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7834372487417615,
+        "cosine_similarity": 0.6214963490391239,
+        "mse": 0.00010124336397817087
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/TOKEN_EMBEDDINGS/TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/TOKEN_EMBEDDINGS/RESUME.pt"
+    }
+  ],
+  "whole_model_055_bpw": "NOT_ACHIEVED"
+}

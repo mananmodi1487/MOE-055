@@ -1,0 +1,24 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0006_FOUR_SCALE_FIXED",
+  "model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "tensor": "model.layers.0.block_sparse_moe.experts.0.w1.weight",
+  "shape": [
+    14336,
+    4096
+  ],
+  "parameters": 58720256,
+  "method": "SVD + Joint ITQ + four scale vectors + chunk-local SmoothSign QAT",
+  "rank": 1728,
+  "qat_steps_completed": 40,
+  "initial_relative_error": 0.7508535442422641,
+  "final_relative_error": 0.7439058166396498,
+  "final_cosine_similarity": 0.6690886134476347,
+  "actual_serialized_bpw": 0.5486466544015067,
+  "artifact_sha256": "1a19d52c782a39075750975593cabfd0e78a449a4ad89c89fa685d5052b04b23",
+  "resumable_checkpoint_created": true,
+  "github_sync": "completed",
+  "conclusion": "Autograd graph reuse bug fixed. QAT completed and improved reconstruction modestly, but matrix quality remains weak. Do not scale this single-branch method to the full model yet.",
+  "next_experiment": "EXP0007_TWO_BRANCH_RESIDUAL_BINARY_FACTOR_TEST",
+  "whole_model_0_55_bpw_achieved": false
+}

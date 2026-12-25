@@ -1,0 +1,1832 @@
+{
+  "project": "MOE-055",
+  "created_utc": "20261225_220815_UTC",
+  "canonical_drive_root": "/content/drive/MyDrive/MOE-055",
+  "excluded_original_model_folder": "02_Original_Model_Checkpoints \u2014 indexed separately",
+  "excluded_archive_folder": "10_Research_Archives \u2014 this snapshot",
+  "file_count": 217,
+  "files": [
+    {
+      "relative_path": "MOE-055_MASTER_Research_and_Compression.ipynb",
+      "size_bytes": 71190,
+      "sha256": "37d840513aff0c28e32550c20e464458d1b0526a6b41838e751641ed437c0cce",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "metadata/config.json",
+      "size_bytes": 798,
+      "sha256": "0a189cfeb8e00e170408b62a9a03c34d45a6cc2ef5d79a77e79a7913eed329ff",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "metadata/pytorch_model.bin.index.json",
+      "size_bytes": 92657,
+      "sha256": "e2059884a97328037a768f3955238322ad9d8c14f81e7a3915f6cd07703e3cfc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "00_Project_Documentation/MOE-055_02_Checkpoint_and_Tensor_Inspection_Report.json",
+      "size_bytes": 666,
+      "sha256": "19891f5814037402d8807eb03af21bf0457f460a3ed19eeebce4711d16ff28ee",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "00_Project_Documentation/HF_MODEL_CARD.md",
+      "size_bytes": 487,
+      "sha256": "f86cdcefdb28db0efd37d4313c146297edb0100f799b62cf79bcfebf70059785",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "00_Project_Documentation/MOE055_MASTER_SOURCE_AUDIT.json",
+      "size_bytes": 515,
+      "sha256": "1b32e3304ff970dd722eed6d6fc855a238cd55ba1f7301b12df0e44e1cd0ec98",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "00_Project_Documentation/RESUME_AFTER_EXAMS.md",
+      "size_bytes": 5579,
+      "sha256": "82b84d3f8038f712cc83138f76cc9dea563d7f378a22a5eb683cc35c61f96f36",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "01_Model_Metadata/config.json",
+      "size_bytes": 798,
+      "sha256": "0a189cfeb8e00e170408b62a9a03c34d45a6cc2ef5d79a77e79a7913eed329ff",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "01_Model_Metadata/pytorch_model.bin.index.json",
+      "size_bytes": 92657,
+      "sha256": "e2059884a97328037a768f3955238322ad9d8c14f81e7a3915f6cd07703e3cfc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "01_Model_Metadata/MOE055_L00_E00_W1_Tensor_Manifest.json",
+      "size_bytes": 666,
+      "sha256": "19891f5814037402d8807eb03af21bf0457f460a3ed19eeebce4711d16ff28ee",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "01_Model_Metadata/MOE055_COMPLETE_SOURCE_DOWNLOAD_MANIFEST.json",
+      "size_bytes": 5588,
+      "sha256": "8e1c7582edc1270e2cf35d9796a63ad9c4adf7880c152edb39923ed118eab001",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/MOE055_L00_E00_W1_ORIGINAL_BF16.pt",
+      "size_bytes": 117442385,
+      "sha256": "7c9caa5f0090f669376036f1f125b6f36c4e5b328404c96155fd8c9a7c51ec99",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/MOE-055_02_Checkpoint_and_Tensor_Inspection.log",
+      "size_bytes": 666,
+      "sha256": "19891f5814037402d8807eb03af21bf0457f460a3ed19eeebce4711d16ff28ee",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0008_SOURCE_TENSOR_INVENTORY.json",
+      "size_bytes": 4617,
+      "sha256": "79e89295a3361942df5090a62d6402f3031c9d4ee1f4843cfc7885b6e7055d15",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0008_CROSS_MATRIX_GENERALIZATION.json",
+      "size_bytes": 10826,
+      "sha256": "b0480db0c90793cba14afafc32265aff68cc5f4e0b84edc8633cb62d82b7b243",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0009_FAIR_SVD_BASELINE_RESULTS.json",
+      "size_bytes": 10970,
+      "sha256": "67408a72da38d6eb6c83b74291e23916b89154d91ac7ca12cd61e018eb11a769",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0010_CENSUS_PROGRESS.json",
+      "size_bytes": 372910,
+      "sha256": "07058b24b4a1314f2583a6f3f0c07845809279ccfcdd507377e40620adf9bd18",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0010_FULL_MODEL_TENSOR_CENSUS.json",
+      "size_bytes": 477739,
+      "sha256": "8e34a0ea24aa6296baac8be2199329de2d21948880d042c02a1eb4c66daed9b8",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0010_FULL_MODEL_TENSOR_INVENTORY.csv",
+      "size_bytes": 148527,
+      "sha256": "5e827df61d8cf579a31c74da4d44c52f9848505f8bae3edaad194206957e31fd",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0011_STRATIFIED_GENERALIZATION.json",
+      "size_bytes": 31911,
+      "sha256": "ca5db01e72c829b789a190fd84680594508bab53274a1cb3a445be36d9f70abd",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "08_Experiment_Logs/EXP0012_INTERNAL_LATENT_ROTATION_ABLATION.json",
+      "size_bytes": 81969,
+      "sha256": "373d5e02231b27d3e0c16cf81cf3f90c8720dfab6f9644110ee0bb12b3d15e56",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0006_RESUMABLE_TRAINING/EXP0006_PROGRESS.json",
+      "size_bytes": 163,
+      "sha256": "30720a51afdd9e8da13e8491d37e768ddda8c9827cf8f4ac5059137c3123b026",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0006_RESUMABLE_TRAINING/EXP0006_RESUME_CHECKPOINT.pt",
+      "size_bytes": 382478071,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0007_RESUMABLE_TRAINING/EXP0007_RESUME.pt",
+      "size_bytes": 379166349,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0007_RESUMABLE_TRAINING/progress.json",
+      "size_bytes": 170,
+      "sha256": "da6b0875df01cd2da0dc1a1a52ed24fb5e2d75b95f9a02e5cb06510fbb49a178",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_Q/RESUME.pt",
+      "size_bytes": 103258111,
+      "sha256": "9f3f13ec587d6698b71f8860a01e7cdf84337c1fb93b28c212312a11ba0704e1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_K/RESUME.pt",
+      "size_bytes": 24599551,
+      "sha256": "98f44c2b4ff8a8874141a9e6a681dae1b3bcd85d0628eb4c97e6bd473a074e2d",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_V/RESUME.pt",
+      "size_bytes": 24599551,
+      "sha256": "18555012e293d851b410730705aa6f86ecce7250f4ac224e3e0f267e36d93865",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_ATTENTION_O/RESUME.pt",
+      "size_bytes": 103258111,
+      "sha256": "6cf49c0f7fdca87ec693a912c46ff71f12e8b1d63ee81ee43b2efef24e199d5b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_Q/RESUME.pt",
+      "size_bytes": 103258111,
+      "sha256": "794bc70e35e82382c269f5b251051319e5c6f5fb879176a189af0e8858a0e9d6",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_K/RESUME.pt",
+      "size_bytes": 24599551,
+      "sha256": "e8161f68d30a853373246a0f31b221109171c878a3f4bcb47017dc3fa0610b81",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_V/RESUME.pt",
+      "size_bytes": 24599551,
+      "sha256": "f71a16c088408866860596b3322d56637bddd2065e780e830e80ec11b527c2a1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_ATTENTION_O/RESUME.pt",
+      "size_bytes": 103258111,
+      "sha256": "66a27b5b5680dabc00a80e15fead5c3aa1094ac5b6beca4667bd57cf28592d99",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E00_W1/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E00_W2/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E00_W3/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E07_W1/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E07_W2/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L15_E07_W3/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E00_W1/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E00_W2/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E00_W3/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E07_W1/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E07_W2/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/L31_E07_W3/RESUME.pt",
+      "size_bytes": 365891839,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0011_RESUMABLE_TRAINING/TOKEN_EMBEDDINGS/RESUME.pt",
+      "size_bytes": 819628543,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_q/RESUME.pt",
+      "size_bytes": 103258047,
+      "sha256": "8f4746f8294df4108e13383836d0515e47c94b4ddaac81b72607cad2146ab262",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_k/RESUME.pt",
+      "size_bytes": 24599423,
+      "sha256": "baa19d8d2be3ccaab4a90c697acbad067c105d97dd99ac34346e5d480479c6c3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_v/RESUME.pt",
+      "size_bytes": 24599423,
+      "sha256": "fb46f41c56008c7b1aabb066df88ead131ce002cdd24b5ea31ffc92772c54276",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_o/RESUME.pt",
+      "size_bytes": 103258047,
+      "sha256": "47d4b41414baf893787f059262555d82e17e74318cbffaea65cc5ae5fddc008f",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/expert_w2/RESUME.pt",
+      "size_bytes": 365891775,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/expert_w3/RESUME.pt",
+      "size_bytes": 365891775,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/lm_head/RESUME.pt",
+      "size_bytes": 819628479,
+      "sha256": null,
+      "hash_status": "SIZE_RECORDED_HASH_SKIPPED_OVER_256MIB"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0001_BINARY_LOW_RANK_SVD_BASELINE/rank512_binary_factors.npz",
+      "size_bytes": 1181881,
+      "sha256": "f2721b570558fce3131d6242a3dfa7e166fb3ada99c8f2a052dec17e27e78ca1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0001_BINARY_LOW_RANK_SVD_BASELINE/experiment_results.json",
+      "size_bytes": 3842,
+      "sha256": "5ea32ade15887b48377b20808575a05dc97ad4a75e42cf06e94e70d014c48fd9",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0002_JOINT_ITQ_OPTIMIZATION/EXP0002_JOINT_ITQ_RANK512.npz",
+      "size_bytes": 1181952,
+      "sha256": "a44d5248ea75c68030afbd0b43850aca29818a901cc8947a1584978cc72daac9",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0002_JOINT_ITQ_OPTIMIZATION/EXP0002_RESULTS.json",
+      "size_bytes": 1137,
+      "sha256": "4487659d4c2a4f104f58a37c047a0834016193262dfc9d5fd896aece6ece01f2",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0003_FULL_0_55_BPW_RANK1750/EXP0003_RANK1750_BINARY_FACTORS.npz",
+      "size_bytes": 4036780,
+      "sha256": "719c9cebeb2d88975bb69a5aad263d60ea87e83d3e9f121b1ae429b8d6a0eccc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0003_FULL_0_55_BPW_RANK1750/EXP0003_RESULTS.json",
+      "size_bytes": 1527,
+      "sha256": "25188cfb21cdf7475727cf8d805b699ad39d6b93e423982ab48f32bb0791d076",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0004_MULTISCALE_BINARY_QAT/EXP0004_FP16_SVD_EQUAL_BUDGET.npz",
+      "size_bytes": 4019118,
+      "sha256": "7aed43ac9ce17ce8180ebab4480c3a6f7fd1644808526d79dc56f6b310efc5f8",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0004_MULTISCALE_BINARY_QAT/EXP0004_MULTISCALE_BINARY_FACTORS.npz",
+      "size_bytes": 4037226,
+      "sha256": "a36380a29282bde9de2dd508e83cd2e6cb9ff09e25be5691df69be4b91fc6d8e",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0004_MULTISCALE_BINARY_QAT/EXP0004_RESULTS.json",
+      "size_bytes": 2157,
+      "sha256": "ea318309220e60875e38107da20d6f71522f219f8319956470d78938f91fdaf6",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0005_OFFICIAL_LITTLEBIT_IMPLEMENTATION_AUDIT/EXP0005_OFFICIAL_IMPLEMENTATION_AUDIT.json",
+      "size_bytes": 13963,
+      "sha256": "879348cf97a67eca0974bca5c3df9b716918ab625d86169973e9f303175e9d03",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0006_FOUR_SCALE_LITTLEBIT_REIMPLEMENTATION/EXP0006_FOUR_SCALE_FACTORS_FIXED.npz",
+      "size_bytes": 4027084,
+      "sha256": "1a19d52c782a39075750975593cabfd0e78a449a4ad89c89fa685d5052b04b23",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0006_FOUR_SCALE_LITTLEBIT_REIMPLEMENTATION/EXP0006_RESULTS_FIXED.json",
+      "size_bytes": 1538,
+      "sha256": "9f1a54ea54999d2c537628a936b76ce679bf291f4720de34657499bc9c24f23f",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0007_TWO_BRANCH_RESIDUAL_COMPRESSION/EXP0007_TWO_BRANCH_BINARY_FACTORS.npz",
+      "size_bytes": 4028586,
+      "sha256": "50fca9d26a34bce8601d153c8f8bedab3311428330e0a376ddbb594369bc2b52",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0007_TWO_BRANCH_RESIDUAL_COMPRESSION/EXP0007_RESULTS.json",
+      "size_bytes": 1171,
+      "sha256": "05a75bd9e5cf0aa5fbe849a6441277944c3bff493cbdfdd4fb5cc6bad75b70a2",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 1129982,
+      "sha256": "162769c2718f90d5488a181a014ee8fb6907beac555f70f4621a3cca40898fda",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.json",
+      "size_bytes": 6074,
+      "sha256": "57e7b1cf3bdb9097faf7fbb3ba15011b9892f7ddab224fd7c4018f09bb6616f9",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/IDENTITY_ITQ50.npz",
+      "size_bytes": 1129986,
+      "sha256": "7d2ded3c69b27d640d0f65a53cb225934554ee613526d470700cc6c04b5dc484",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/IDENTITY_ITQ50.json",
+      "size_bytes": 6068,
+      "sha256": "05506a51ae0a6d2c81b2f2339b368177055f30ceef1600457d953b867f1916e3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 1130110,
+      "sha256": "633b69c6eb388a228386bb84f50db47da1181d92c6ef3cc0a91144ad0be34c54",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.json",
+      "size_bytes": 6107,
+      "sha256": "89992b8187ad6226a48be0f54c9f08a877e7743c3c519da4849dabecca12e9f2",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 1129942,
+      "sha256": "c7979146b76084d109fd385780d95c8f57d721d06829ce729e6ea00faf0ded01",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.json",
+      "size_bytes": 6063,
+      "sha256": "e9edeaf75310548e282668d0e6e60e6d9162d277ada013a4d397652a9a8294f4",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/IDENTITY_ITQ50.npz",
+      "size_bytes": 1129926,
+      "sha256": "3eec541390eb30301773433226963e12915a36009657c9f297ce1d00c3677b01",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/IDENTITY_ITQ50.json",
+      "size_bytes": 6053,
+      "sha256": "e0957672dd150cf5aa175851b57a2a2d33f457b36bc747e074f33dfb254ba498",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 1130110,
+      "sha256": "015e36e1366f674d2404a94133dbeb28d29718322966583242dc8e908eba8b53",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.json",
+      "size_bytes": 6106,
+      "sha256": "0d826a389cb678d536f6d3b98446a8da9bcc42ca30e485609fad01c61b41e346",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 3906378,
+      "sha256": "f94c63753aa8843f65b3ae0d185c556944713f76dbbbc2bbb079bafd9dbec98e",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/LEGACY_IDENTITY_ITQ6.json",
+      "size_bytes": 6073,
+      "sha256": "1f5bc02d886db4c4359e702809db89bf3c84679ccc0abe8d603afe7dd98a06c1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/IDENTITY_ITQ50.npz",
+      "size_bytes": 3906406,
+      "sha256": "d746bbfcdfc38d39eda4c1c60e39e0640fea07999a32ead10ca4d4750b40d230",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/IDENTITY_ITQ50.json",
+      "size_bytes": 6074,
+      "sha256": "254e4568a93d74e7a57465cc15c8a60fd5374b47883e0c95e2c4ffdaeb5241db",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 3906534,
+      "sha256": "afb1c67ba8dbd40aeb2e8ca43a0f18db02cae5bdd7c5313e65d6ecda1f9f88a1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/ORTHOGONAL_INIT_ITQ50.json",
+      "size_bytes": 6113,
+      "sha256": "ea8cbdb77c27db960da86d1a7076af4ee8025ae7634f6b93461e08b88d8a26f7",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 3906390,
+      "sha256": "b076fa7e082a9a40b5465f12a8aff335ddcd827f580c056a5ef74f49c964d69b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/LEGACY_IDENTITY_ITQ6.json",
+      "size_bytes": 6075,
+      "sha256": "4e4ff1fba9eebac688ad9349a3c1040ec9ec3cd523be7f7ef14952ce4aabc42f",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/IDENTITY_ITQ50.npz",
+      "size_bytes": 3906382,
+      "sha256": "bb96d904997c18e02afbcb191847f34466201620c12d2ed42025395cbe90f0fa",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/IDENTITY_ITQ50.json",
+      "size_bytes": 6067,
+      "sha256": "adccdabf739f52ae638a59288a1ad22b9d40f4e6e2e6b2edb9164cd0abf9bf4e",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 3906490,
+      "sha256": "00817cb08c01eb990c6b96f0394730ccdd31908569a7e687fed314f864b16f06",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/ORTHOGONAL_INIT_ITQ50.json",
+      "size_bytes": 6102,
+      "sha256": "fe17ed0ae19c6193f0a394b1e81d6bfaf8851de2570738c029c63834330bcce2",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_Q/TWO_BRANCH.npz",
+      "size_bytes": 1115898,
+      "sha256": "53247ef994511220c4cb4b745582f2680216ae18e9f9e803245630744d06c04e",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_Q/RESULT.json",
+      "size_bytes": 1343,
+      "sha256": "e3a133659a56b33c24e24c2468ffe71c25b972274dc18a92cb4499db09b1d955",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_K/TWO_BRANCH.npz",
+      "size_bytes": 282582,
+      "sha256": "1ed5a4d71307674e7766f50180cf1ba6c79685d050fe510b5cfc44b67ef7537a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_K/RESULT.json",
+      "size_bytes": 1341,
+      "sha256": "367a7eaa4a1c53e391d9d79bbd936a88401fc1439f16455728741c55fe971565",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_V/TWO_BRANCH.npz",
+      "size_bytes": 282586,
+      "sha256": "3529bab8f2b29ed4c8a7a5f6ccff2e197d9b830af31aadc2d9bb3b5756a0feeb",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_V/RESULT.json",
+      "size_bytes": 1343,
+      "sha256": "02d82be90c1894ccd34c35fb6657e978818f0b834d708dca171756a7ba7a4656",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_O/TWO_BRANCH.npz",
+      "size_bytes": 1115898,
+      "sha256": "da405335fa1adb58d844ebbda2e30b780900b50ad0f728b31fcb55332c5565da",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_O/RESULT.json",
+      "size_bytes": 1342,
+      "sha256": "b890c531d7493767f06e94605f9f1812e0fdbfd3253b82cb0def3afed49d7490",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_Q/TWO_BRANCH.npz",
+      "size_bytes": 1115906,
+      "sha256": "f3557caeef066e0998aeda0fb2b91f8a506cddbcdbf010f82e79a95943fbae73",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_Q/RESULT.json",
+      "size_bytes": 1344,
+      "sha256": "50510cd1e04d170ed04c274cfbf62948829f84af1cb78cbd418ffee266bc21bc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_K/TWO_BRANCH.npz",
+      "size_bytes": 282582,
+      "sha256": "b42821fd873d55985fae06ca457ffc3fec52d3cdb8afe92f3614b5a9960d7455",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_K/RESULT.json",
+      "size_bytes": 1342,
+      "sha256": "825198161ec468c93d5c0eb8ff194969992a72950ca7fc7c9174d0deded5feff",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_V/TWO_BRANCH.npz",
+      "size_bytes": 282578,
+      "sha256": "915e2072eb941e46e639f08668aa9454d75f030df08bf2ab5ebfeba0d59bcaad",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_V/RESULT.json",
+      "size_bytes": 1338,
+      "sha256": "ef1d37bc1401ab9d14be7087c6b8705fd341a301f3baf2cbb3746c1d16db3561",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_O/TWO_BRANCH.npz",
+      "size_bytes": 1115902,
+      "sha256": "10ff66ef1376572ddb83a79892b3974af43a36dc6a82edd8013f964dffe04bad",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_O/RESULT.json",
+      "size_bytes": 1344,
+      "sha256": "a2f59d2042cd82f68d4f3fb82695051c118f841b165cbd633d86df76c1751e68",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "sha256": "45f97c8353a01147ce354c3a6315f1cdb0ac46fe9c1187fc83dc79fcf8a2ae0d",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W1/RESULT.json",
+      "size_bytes": 1333,
+      "sha256": "396849522dab56160c02f866bc7d0f5f8563bdc47363a1f3cbef42bccf456b1c",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "sha256": "e3fe1d128e19da076ace6ca9593779944fcca01afa61c706ad912a79255704fd",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W2/RESULT.json",
+      "size_bytes": 1334,
+      "sha256": "33590a3b21891bb160988a0a5a7fcb27acf9351178e7b1cd7fffa191430d0561",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "sha256": "435de996017fdb686fcb746cbc451ad61240ffce4abe270d8c1d2ccdd3ce04a1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W3/RESULT.json",
+      "size_bytes": 1335,
+      "sha256": "e3321b34314f849f3d6d59921ba42ebcbac73da3f3953d7d24178f64f3b63fb8",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892338,
+      "sha256": "8aa2c1bbc62da11cd4279b57aa2921318df16d0dc9aa68287a309935fac88f38",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W1/RESULT.json",
+      "size_bytes": 1334,
+      "sha256": "a9a0e6b5f5d43a21484cdf782e32b4178592d17e0ba6aedaa55248373d0980cf",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892334,
+      "sha256": "5ddd1243fe5469bbcc4136c44d4b1a693a35431f32c585483f51ef2e77ef5b50",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W2/RESULT.json",
+      "size_bytes": 1333,
+      "sha256": "9f7e67579210163d20fda0f290de3004102619d7cfe5e3d637391aad448d94d5",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "sha256": "9ea764a8ec12d4d7ea8c2d5aa7c3a68e2efe7b3d8e054eccf4b70c7ab765be6b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W3/RESULT.json",
+      "size_bytes": 1335,
+      "sha256": "f539a2b5c1b333ab913af5fdb0eb24022a038fa0e34545f0a5ecbff61501809d",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "sha256": "ec9e42a99a170818105f7668c3ad67877a72d7c8a6169028b1ea9325e39fdbb1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W1/RESULT.json",
+      "size_bytes": 1335,
+      "sha256": "a9c095aa543b555fab785c5b9d2f5d82504eb7f4f579d1f67a65dff1cdc54b97",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "sha256": "06db6bca389216104bdfca4c8ca9b3e850f24d04d453d71c6365bd68c5eb74bc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W2/RESULT.json",
+      "size_bytes": 1335,
+      "sha256": "7370bc47a79075974e73bbdd105d0d45637d5822e43d029ba7f65a9978650744",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "sha256": "3afbbf81a46832b60730ba2c1192678d6491e497b77f9b15e858ea1bde9955fd",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W3/RESULT.json",
+      "size_bytes": 1335,
+      "sha256": "2f6e8de1dda711a77a79da81c549504dbc12daeee52a017e9e0a9f5e4bbe8466",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "sha256": "8452fc1f81fffb8c296f27d3aa6d2d123065615936431bc9824c71bac1bfebb2",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W1/RESULT.json",
+      "size_bytes": 1333,
+      "sha256": "fdaca87470f3f0af319720ef1f783f92079591f277e012dadbbb439048fba795",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "sha256": "3936dce6d317c38340a731d74ff1d3fd00b4edb2c3325a0a7cc76b9402ec15db",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W2/RESULT.json",
+      "size_bytes": 1334,
+      "sha256": "c5b34bef4238bb3e1f2b38a0ea055d1840a78002e1c833a351e568a8edce8ee3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892350,
+      "sha256": "cac8c64c74efc311cfcac0f09904f0ee9f54af30bfd6c6d2ce40046fddde48e5",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W3/RESULT.json",
+      "size_bytes": 1338,
+      "sha256": "56985b41ee573bc436bc962e0fd82d424ec3182869a436dd08ad1b949b9113f5",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/TOKEN_EMBEDDINGS/TWO_BRANCH.npz",
+      "size_bytes": 8685880,
+      "sha256": "0ba5e5ae7667008abbc9d87d019ecdf69ca105c388ea860bb81e441a4f6f4a64",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/TOKEN_EMBEDDINGS/RESULT.json",
+      "size_bytes": 1343,
+      "sha256": "31aef1ddfebf6f22f16e18c6847767fbaff40eebd384f0ad6d3c5e7625590dcd",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_q/attention_q_FP16_SVD.npz",
+      "size_bytes": 1100592,
+      "sha256": "72ddde792a2263ea2d976f9b563512ced8a50bd242fee508c4a699fe44da34d1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_q/attention_q_SVD_RESULT.json",
+      "size_bytes": 1329,
+      "sha256": "08ec30366a38e8ad907ed8b3427654ce93e33b8a0c79a41b91047eed102d1028",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_k/attention_k_FP16_SVD.npz",
+      "size_bytes": 279340,
+      "sha256": "2cc53db101e5a362b8ef15dbda20c53d79f2e913921258aab8347ece7b63d06b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_k/attention_k_SVD_RESULT.json",
+      "size_bytes": 1327,
+      "sha256": "873ff5308ca967157c40824289725e2af7b6d22373b56ac45b7dbb2f946892b9",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_v/attention_v_FP16_SVD.npz",
+      "size_bytes": 279340,
+      "sha256": "c0a05a4b7de161fd8b43891ed9fa8bbb702cdd0f6cbefd137d781492ebf0990a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_v/attention_v_SVD_RESULT.json",
+      "size_bytes": 1326,
+      "sha256": "154386c168d995bdb38046d88180fe02605944ba3936c570564f9d976414e94b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_o/attention_o_FP16_SVD.npz",
+      "size_bytes": 1100592,
+      "sha256": "156782f7ac6980375e67e3d3a49a3318ccaf924c335cfb5af9fd23b7c8b0924b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_o/attention_o_SVD_RESULT.json",
+      "size_bytes": 1327,
+      "sha256": "603f628a2a51cca4280d453dee5e58696a6c1f61ede232c5f5d1b1c319e6fdf2",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w2/expert_w2_FP16_SVD.npz",
+      "size_bytes": 3873636,
+      "sha256": "decac493891b431f1384676894270d5b2d7fd66889cdeb2ceeae92d3fb7b13af",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w2/expert_w2_SVD_RESULT.json",
+      "size_bytes": 1335,
+      "sha256": "390827ea3460d116e00de5eb3f1bf0ee2140b3ae586a24d06f4c18cc0d98fc5e",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w3/expert_w3_FP16_SVD.npz",
+      "size_bytes": 3873636,
+      "sha256": "fc908183d56b758f1e351d4fccd6cb03722b96abb8d01cc5d08890838fa987b6",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w3/expert_w3_SVD_RESULT.json",
+      "size_bytes": 1336,
+      "sha256": "8c01e34a60c8219b9beba94df6311bc52c425a8b55781699871e8fe0ee6c2284",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/lm_head/lm_head_FP16_SVD.npz",
+      "size_bytes": 8666280,
+      "sha256": "cb19ecf10575ff6e7660f7c6a98c2b4fc78110d8a398766368fded2cca51da6b",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/lm_head/lm_head_SVD_RESULT.json",
+      "size_bytes": 1297,
+      "sha256": "5742b3c0c81973cd161afc626727b199c59816029e2035a596c436c43e2af269",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_q/attention_q_TWO_BRANCH.npz",
+      "size_bytes": 1115714,
+      "sha256": "1190b675826aef96a4a46038aa4271c5dac5ed7b190d05f7dbfbf9fa28b6bab3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_q/attention_q_RESULT.json",
+      "size_bytes": 1294,
+      "sha256": "aebf9bc9c4d6463830702318138552e00749bd9408ef14ef12ea19e14739026a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_k/attention_k_TWO_BRANCH.npz",
+      "size_bytes": 282386,
+      "sha256": "7a15da58c33ec4ea3aabde749514dab830344ec594765c5b8bff2392fe7aa632",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_k/attention_k_RESULT.json",
+      "size_bytes": 1289,
+      "sha256": "a0e4f4e3eb98c6508224a31135aa71ae670546a09fdb75eb845900abac75eb48",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_v/attention_v_TWO_BRANCH.npz",
+      "size_bytes": 282394,
+      "sha256": "5bf14572d11e281aa2fa0ad2ffba6e329c6a0b287a660ca71a8021b5789fcb00",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_v/attention_v_RESULT.json",
+      "size_bytes": 1292,
+      "sha256": "58259f4851d74e01d166123114c7e560c352a894022ebe9ed0305132e1a2198a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_o/attention_o_TWO_BRANCH.npz",
+      "size_bytes": 1115714,
+      "sha256": "ff8e7404d2100fb925757e489bbb101a55a5704a074455c9d3c75485ec859380",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_o/attention_o_RESULT.json",
+      "size_bytes": 1293,
+      "sha256": "b18fa0ad96afffd4ab97798377a2e98409322dd808bed88621b9c3559db0bdc3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w2/expert_w2_TWO_BRANCH.npz",
+      "size_bytes": 3892186,
+      "sha256": "4c7318813220801a4b0a130b08d2172e1847d29fe8a76d826c5560f679e3aa45",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w2/expert_w2_RESULT.json",
+      "size_bytes": 1296,
+      "sha256": "a804f2c8ad0c4504f25d6276db9c0e5872af5c33fd2e92653e7355aea27317b6",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w3/expert_w3_TWO_BRANCH.npz",
+      "size_bytes": 3892174,
+      "sha256": "5eea9b5939063f3b014577f65124be81df4d63bca058707b2b7732f63ec782d0",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w3/expert_w3_RESULT.json",
+      "size_bytes": 1293,
+      "sha256": "189a59eef36f73b394bb7c8454291e83f93dbae86618eb66205234b96f419037",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/lm_head/lm_head_TWO_BRANCH.npz",
+      "size_bytes": 8685592,
+      "sha256": "7eb7f13f734313dfef0c2d37914966c72f8defe13f161cfdb6037d1403387c40",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/lm_head/lm_head_RESULT.json",
+      "size_bytes": 1253,
+      "sha256": "51a60798c0280ff22633c75bb6e4e0e88e448c1058b90975e383004baf8c039a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_q.pt",
+      "size_bytes": 33556037,
+      "sha256": "55f7b18c2deaab69811e1c71f238e5b54cae15611fba0234c8d0b131ca10af3e",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_q.pt.json",
+      "size_bytes": 282,
+      "sha256": "ca3bc62538de613af538c83d35575eeca717533094556572d1346c3b01afef27",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_k.pt",
+      "size_bytes": 8390213,
+      "sha256": "816b85473aaf0595431cbf6c411918769341b34fa28fccc434447c72d62e5506",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_k.pt.json",
+      "size_bytes": 282,
+      "sha256": "b8ac1350c8366cbe35a73175f6b45781b7c59928d8760216f9bf8853da12d8cc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_v.pt",
+      "size_bytes": 8390213,
+      "sha256": "7b2aa534fa99e1c0e1555202727035e2eb6ed16650aa86057308bd95c04ed77c",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_v.pt.json",
+      "size_bytes": 282,
+      "sha256": "7344b61d36969f399f8073abe4d2b08f22ed6c4d90b69fc5cf5899f3c8b70188",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_o.pt",
+      "size_bytes": 33556037,
+      "sha256": "694ce036f1e6c77532c714ee76e115237368b15b3d17732c4064f3b8c8fbe4bc",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/attention_o.pt.json",
+      "size_bytes": 282,
+      "sha256": "1c1c6b381af883efb1b6668946ccb17271beefadb99679d0ba42111021ff0c29",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/expert_w2.pt",
+      "size_bytes": 117442103,
+      "sha256": "27d31ecbb06773d29aa66847b213c1d00271eb69608a05d49021be55730871aa",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/expert_w2.pt.json",
+      "size_bytes": 294,
+      "sha256": "6a245ae332cd85adf5bd4e56a2e6b7ed57bf83ea0e917b6b0f3bb0430fe230d8",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/expert_w3.pt",
+      "size_bytes": 117442103,
+      "sha256": "387533a0f3f6b368e796011c1cfe68ca7943158350186ffe8da667c568957f62",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/expert_w3.pt.json",
+      "size_bytes": 294,
+      "sha256": "2b81b6853c3f849fec2f233379b11a56442ac839f099013b2513f8ce45bf9de1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/lm_head.pt",
+      "size_bytes": 262161961,
+      "sha256": "4bad27936aa183362eeea54ee8f64a458b396eb075826215a28baa2c2be2db84",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0008_CROSS_MATRIX_INPUTS/lm_head.pt.json",
+      "size_bytes": 255,
+      "sha256": "8a922f7e21553806e4f24149279c840702f46cadf100f094c93a2555505b1870",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_Q.pt",
+      "size_bytes": 33556065,
+      "sha256": "52a41c738de3b6d5e6565049ef268731b1016c699e9118522ffa568dad7a7303",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_Q.pt.json",
+      "size_bytes": 350,
+      "sha256": "cdafcdf17a29b951f0c6a3e6e57a06d360ca16354fbe766bb207f0e925364342",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_K.pt",
+      "size_bytes": 8390241,
+      "sha256": "43e4bd5769f42d58134953d520bd40de6fb1fb4dfd77fd2e317fd229ced64559",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_K.pt.json",
+      "size_bytes": 350,
+      "sha256": "cd5d094ae7958645cb90758123166d37672211717ef836a43f26174e41659e8d",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_V.pt",
+      "size_bytes": 8390241,
+      "sha256": "c61b954cfb006cf13e3ad1fea229967b6c19e770c4e5770d7b57880f2750c99a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_V.pt.json",
+      "size_bytes": 350,
+      "sha256": "4f467117aeb32a7a245f5f5d0812efa65024e9c59e722051b829949a322ad9a5",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_O.pt",
+      "size_bytes": 33556065,
+      "sha256": "677abff2dae5684c7ed778a9b3392229dd5896c5c58698b46044c65f6ce69182",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_ATTENTION_O.pt.json",
+      "size_bytes": 350,
+      "sha256": "b3a3d4f469ddb21eef3baf5ffe557dc6f2bd9bd0dda144bd42189d96a124c450",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E00_W1.pt",
+      "size_bytes": 117442110,
+      "sha256": "23d488154459a0c631c397c5981606ee7b9fefbbae87aa010173cd44023b22d3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E00_W1.pt.json",
+      "size_bytes": 354,
+      "sha256": "7f4ce38b8ef52b32b4f799a4abd7fed1abdfb5b2c9bbf381989daa7c5b295269",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E00_W2.pt",
+      "size_bytes": 117442110,
+      "sha256": "d32faea7a98bd7b1183db34d36d733eb4805df44035b4cdb250302bee1def442",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E00_W2.pt.json",
+      "size_bytes": 354,
+      "sha256": "1f8dba000745a3e79fec24d3ae6412d20146bb3314d1361e835814e64e29da3a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E00_W3.pt",
+      "size_bytes": 117442110,
+      "sha256": "43cc089e737aeaf4881754a246d740d7ada173199104d8c13d11e7e947a62cdf",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E00_W3.pt.json",
+      "size_bytes": 354,
+      "sha256": "7494ef46e3e30596a8f60009c925fb589a605b031e0c63d515693c003179e7d3",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_Q.pt",
+      "size_bytes": 33556065,
+      "sha256": "ff916b6af6b6a3cbb8c8415cf12406302a1c26970beae6e1e7568daa06017cc1",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_Q.pt.json",
+      "size_bytes": 350,
+      "sha256": "ef9b9d6bd30da31bd01ec1558dc3c5041aa3f313bbc4b4bd44d7726e89432429",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_K.pt",
+      "size_bytes": 8390241,
+      "sha256": "54984427f21ec1858f7e7bef507f4539901f9e1e2016b3df482af183803fb99a",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_K.pt.json",
+      "size_bytes": 350,
+      "sha256": "473056b2d77d6d0dffc1dfb385c7eebd07f432705afc522b4cdc5d5a1f6acedd",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_V.pt",
+      "size_bytes": 8390241,
+      "sha256": "89fc4d1c0db29451bdace2c45655e358007fdc142780a96358929b14246618f6",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_V.pt.json",
+      "size_bytes": 350,
+      "sha256": "316bb6bc62054bc542ce3c9a164e16b9b1116f1515df91b4c1be508438ed1a50",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_O.pt",
+      "size_bytes": 33556065,
+      "sha256": "a080e53b71c70d3c6293da4884ed95d3025d374239df63fa9a81a06722a0eb56",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_ATTENTION_O.pt.json",
+      "size_bytes": 350,
+      "sha256": "68b45100039c5d29c85565964cb53ac4c4933b4da2921f1cbd9221ee316e966f",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E00_W1.pt",
+      "size_bytes": 117442110,
+      "sha256": "38712d33f264b5618ce2f400eb02aaa0f51c738fe2aee6487058a2fab6113ece",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E00_W1.pt.json",
+      "size_bytes": 354,
+      "sha256": "c920ee8bdce8c9d36f0a4972f971c88eeb60c985d9d80d94509119fdd389d820",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E00_W2.pt",
+      "size_bytes": 117442110,
+      "sha256": "f2188e45b0074aea72f6dfd96b60d7daa9a76b2131b1a29692cd5375d6516fa9",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E00_W2.pt.json",
+      "size_bytes": 354,
+      "sha256": "775aa79e29e1c64f2bbdb64fc9d608ad1d32e26d429878278415726e9b22b34c",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E00_W3.pt",
+      "size_bytes": 117442110,
+      "sha256": "fa8d748d039ad35b7c9dd9e3ea14f598fdaa9450cc0fee2bfc28969104b0eb1f",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E00_W3.pt.json",
+      "size_bytes": 354,
+      "sha256": "c3e40aa1531995f53baddedacce8f3dd5562796ed06a7fc9045480f06bf2f391",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E07_W1.pt",
+      "size_bytes": 117442110,
+      "sha256": "57665423adbeeefd2bf8f7947a75a935e4d8daf0343992def99309040292c322",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E07_W1.pt.json",
+      "size_bytes": 354,
+      "sha256": "74251c4c19f78f9147cf3634a78ffa2b2b679ae4ae1baff8b490fa54c3441e65",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E07_W2.pt",
+      "size_bytes": 117442110,
+      "sha256": "4722ad4ac27033e101cf073376f8a24bd8280724521d097737430a1ca137fff7",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E07_W2.pt.json",
+      "size_bytes": 354,
+      "sha256": "69246933e785baaa1166a2a28edb48bdd0ad118822d3c0e3f7535cad9fdbe38f",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E07_W3.pt",
+      "size_bytes": 117442110,
+      "sha256": "dccf297b36d247b608d8dca30a8b2c3ebfd4b42c98c4770d352c14a34e834754",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L31_E07_W3.pt.json",
+      "size_bytes": 354,
+      "sha256": "4366d0d0247acaf4f735a4d7ad2d88778b1d1ffb682cf9108351fb4feb2524ab",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E07_W1.pt",
+      "size_bytes": 117442110,
+      "sha256": "5e0304b4994a64d80cfbc4fe8abdce2746a5cd0daba83a3073f86014bb313740",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E07_W1.pt.json",
+      "size_bytes": 354,
+      "sha256": "750cb964d040d3a4ca057c9bec147f5ec497616099163359c9c1bc01c186a798",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E07_W2.pt",
+      "size_bytes": 117442110,
+      "sha256": "a1c00287c479a2b17233d28a83620abf74bb59bca8e29adc842885d6d95b71a5",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E07_W2.pt.json",
+      "size_bytes": 354,
+      "sha256": "338978b0379dfd11b56c208b8d6d9911102c3f54d9fa73bb9d0172ceee34687c",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E07_W3.pt",
+      "size_bytes": 117442110,
+      "sha256": "fd40d522bfd37afbb7814e67d263d7fbce970f632934405713f2d2783a9a65e4",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/L15_E07_W3.pt.json",
+      "size_bytes": 354,
+      "sha256": "5f46d711770c690914f3104ae8439d5722496b0fd89b2dcb41933906409a5a5d",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/TOKEN_EMBEDDINGS.pt",
+      "size_bytes": 262162024,
+      "sha256": "9e62b6a6c687fa6fb26c19afdb41b95b9087ddca9c10b86d6e60944212a1076c",
+      "hash_status": "VERIFIED"
+    },
+    {
+      "relative_path": "03_Extracted_Model_Tensors/EXP0011_STRATIFIED_INPUTS/TOKEN_EMBEDDINGS.pt.json",
+      "size_bytes": 345,
+      "sha256": "67a086d81a7207a8c56991cde8cdd828c75d17eb55d89599d922e487fd0fef63",
+      "hash_status": "VERIFIED"
+    }
+  ],
+  "original_source_shards": [
+    {
+      "file": "pytorch_model-00001-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00001-of-00019.bin",
+      "size_bytes": 4892837185,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00002-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00002-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00003-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00003-of-00019.bin",
+      "size_bytes": 4983016209,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00004-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00004-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00005-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00005-of-00019.bin",
+      "size_bytes": 4983016161,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00006-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00006-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00007-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00007-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00008-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00008-of-00019.bin",
+      "size_bytes": 4983016185,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00009-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00009-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00010-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00010-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00011-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00011-of-00019.bin",
+      "size_bytes": 4983016149,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00012-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00012-of-00019.bin",
+      "size_bytes": 4983016149,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00013-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00013-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00014-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00014-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00015-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00015-of-00019.bin",
+      "size_bytes": 4983016185,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00016-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00016-of-00019.bin",
+      "size_bytes": 4983016125,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00017-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00017-of-00019.bin",
+      "size_bytes": 4899045759,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00018-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00018-of-00019.bin",
+      "size_bytes": 4983016161,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    },
+    {
+      "file": "pytorch_model-00019-of-00019.bin",
+      "path": "/content/drive/MyDrive/MOE-055/02_Original_Model_Checkpoints/dolphin-2.7-mixtral-8x7b/pytorch_model-00019-of-00019.bin",
+      "size_bytes": 4221705063,
+      "sha256_recomputed": false,
+      "sha256_note": "Source was previously verified by the download workflow; original shard is preserved in Drive."
+    }
+  ],
+  "artifact_hash_verification": [
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_Q/TWO_BRANCH.npz",
+      "size_bytes": 1115898,
+      "expected_sha256": "53247ef994511220c4cb4b745582f2680216ae18e9f9e803245630744d06c04e",
+      "actual_sha256": "53247ef994511220c4cb4b745582f2680216ae18e9f9e803245630744d06c04e",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_K/TWO_BRANCH.npz",
+      "size_bytes": 282582,
+      "expected_sha256": "1ed5a4d71307674e7766f50180cf1ba6c79685d050fe510b5cfc44b67ef7537a",
+      "actual_sha256": "1ed5a4d71307674e7766f50180cf1ba6c79685d050fe510b5cfc44b67ef7537a",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_V/TWO_BRANCH.npz",
+      "size_bytes": 282586,
+      "expected_sha256": "3529bab8f2b29ed4c8a7a5f6ccff2e197d9b830af31aadc2d9bb3b5756a0feeb",
+      "actual_sha256": "3529bab8f2b29ed4c8a7a5f6ccff2e197d9b830af31aadc2d9bb3b5756a0feeb",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_ATTENTION_O/TWO_BRANCH.npz",
+      "size_bytes": 1115898,
+      "expected_sha256": "da405335fa1adb58d844ebbda2e30b780900b50ad0f728b31fcb55332c5565da",
+      "actual_sha256": "da405335fa1adb58d844ebbda2e30b780900b50ad0f728b31fcb55332c5565da",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_Q/TWO_BRANCH.npz",
+      "size_bytes": 1115906,
+      "expected_sha256": "f3557caeef066e0998aeda0fb2b91f8a506cddbcdbf010f82e79a95943fbae73",
+      "actual_sha256": "f3557caeef066e0998aeda0fb2b91f8a506cddbcdbf010f82e79a95943fbae73",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_K/TWO_BRANCH.npz",
+      "size_bytes": 282582,
+      "expected_sha256": "b42821fd873d55985fae06ca457ffc3fec52d3cdb8afe92f3614b5a9960d7455",
+      "actual_sha256": "b42821fd873d55985fae06ca457ffc3fec52d3cdb8afe92f3614b5a9960d7455",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_V/TWO_BRANCH.npz",
+      "size_bytes": 282578,
+      "expected_sha256": "915e2072eb941e46e639f08668aa9454d75f030df08bf2ab5ebfeba0d59bcaad",
+      "actual_sha256": "915e2072eb941e46e639f08668aa9454d75f030df08bf2ab5ebfeba0d59bcaad",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_ATTENTION_O/TWO_BRANCH.npz",
+      "size_bytes": 1115902,
+      "expected_sha256": "10ff66ef1376572ddb83a79892b3974af43a36dc6a82edd8013f964dffe04bad",
+      "actual_sha256": "10ff66ef1376572ddb83a79892b3974af43a36dc6a82edd8013f964dffe04bad",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "45f97c8353a01147ce354c3a6315f1cdb0ac46fe9c1187fc83dc79fcf8a2ae0d",
+      "actual_sha256": "45f97c8353a01147ce354c3a6315f1cdb0ac46fe9c1187fc83dc79fcf8a2ae0d",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "e3fe1d128e19da076ace6ca9593779944fcca01afa61c706ad912a79255704fd",
+      "actual_sha256": "e3fe1d128e19da076ace6ca9593779944fcca01afa61c706ad912a79255704fd",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E00_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "435de996017fdb686fcb746cbc451ad61240ffce4abe270d8c1d2ccdd3ce04a1",
+      "actual_sha256": "435de996017fdb686fcb746cbc451ad61240ffce4abe270d8c1d2ccdd3ce04a1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892338,
+      "expected_sha256": "8aa2c1bbc62da11cd4279b57aa2921318df16d0dc9aa68287a309935fac88f38",
+      "actual_sha256": "8aa2c1bbc62da11cd4279b57aa2921318df16d0dc9aa68287a309935fac88f38",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892334,
+      "expected_sha256": "5ddd1243fe5469bbcc4136c44d4b1a693a35431f32c585483f51ef2e77ef5b50",
+      "actual_sha256": "5ddd1243fe5469bbcc4136c44d4b1a693a35431f32c585483f51ef2e77ef5b50",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L15_E07_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "9ea764a8ec12d4d7ea8c2d5aa7c3a68e2efe7b3d8e054eccf4b70c7ab765be6b",
+      "actual_sha256": "9ea764a8ec12d4d7ea8c2d5aa7c3a68e2efe7b3d8e054eccf4b70c7ab765be6b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "ec9e42a99a170818105f7668c3ad67877a72d7c8a6169028b1ea9325e39fdbb1",
+      "actual_sha256": "ec9e42a99a170818105f7668c3ad67877a72d7c8a6169028b1ea9325e39fdbb1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "06db6bca389216104bdfca4c8ca9b3e850f24d04d453d71c6365bd68c5eb74bc",
+      "actual_sha256": "06db6bca389216104bdfca4c8ca9b3e850f24d04d453d71c6365bd68c5eb74bc",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E00_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892342,
+      "expected_sha256": "3afbbf81a46832b60730ba2c1192678d6491e497b77f9b15e858ea1bde9955fd",
+      "actual_sha256": "3afbbf81a46832b60730ba2c1192678d6491e497b77f9b15e858ea1bde9955fd",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W1/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "8452fc1f81fffb8c296f27d3aa6d2d123065615936431bc9824c71bac1bfebb2",
+      "actual_sha256": "8452fc1f81fffb8c296f27d3aa6d2d123065615936431bc9824c71bac1bfebb2",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W2/TWO_BRANCH.npz",
+      "size_bytes": 3892346,
+      "expected_sha256": "3936dce6d317c38340a731d74ff1d3fd00b4edb2c3325a0a7cc76b9402ec15db",
+      "actual_sha256": "3936dce6d317c38340a731d74ff1d3fd00b4edb2c3325a0a7cc76b9402ec15db",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/L31_E07_W3/TWO_BRANCH.npz",
+      "size_bytes": 3892350,
+      "expected_sha256": "cac8c64c74efc311cfcac0f09904f0ee9f54af30bfd6c6d2ce40046fddde48e5",
+      "actual_sha256": "cac8c64c74efc311cfcac0f09904f0ee9f54af30bfd6c6d2ce40046fddde48e5",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0011",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0011_STRATIFIED_GENERALIZATION/TOKEN_EMBEDDINGS/TWO_BRANCH.npz",
+      "size_bytes": 8685880,
+      "expected_sha256": "0ba5e5ae7667008abbc9d87d019ecdf69ca105c388ea860bb81e441a4f6f4a64",
+      "actual_sha256": "0ba5e5ae7667008abbc9d87d019ecdf69ca105c388ea860bb81e441a4f6f4a64",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 1129982,
+      "expected_sha256": "162769c2718f90d5488a181a014ee8fb6907beac555f70f4621a3cca40898fda",
+      "actual_sha256": "162769c2718f90d5488a181a014ee8fb6907beac555f70f4621a3cca40898fda",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/IDENTITY_ITQ50.npz",
+      "size_bytes": 1129986,
+      "expected_sha256": "7d2ded3c69b27d640d0f65a53cb225934554ee613526d470700cc6c04b5dc484",
+      "actual_sha256": "7d2ded3c69b27d640d0f65a53cb225934554ee613526d470700cc6c04b5dc484",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 1130110,
+      "expected_sha256": "633b69c6eb388a228386bb84f50db47da1181d92c6ef3cc0a91144ad0be34c54",
+      "actual_sha256": "633b69c6eb388a228386bb84f50db47da1181d92c6ef3cc0a91144ad0be34c54",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 1129942,
+      "expected_sha256": "c7979146b76084d109fd385780d95c8f57d721d06829ce729e6ea00faf0ded01",
+      "actual_sha256": "c7979146b76084d109fd385780d95c8f57d721d06829ce729e6ea00faf0ded01",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/IDENTITY_ITQ50.npz",
+      "size_bytes": 1129926,
+      "expected_sha256": "3eec541390eb30301773433226963e12915a36009657c9f297ce1d00c3677b01",
+      "actual_sha256": "3eec541390eb30301773433226963e12915a36009657c9f297ce1d00c3677b01",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_ATTENTION_Q/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 1130110,
+      "expected_sha256": "015e36e1366f674d2404a94133dbeb28d29718322966583242dc8e908eba8b53",
+      "actual_sha256": "015e36e1366f674d2404a94133dbeb28d29718322966583242dc8e908eba8b53",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 3906378,
+      "expected_sha256": "f94c63753aa8843f65b3ae0d185c556944713f76dbbbc2bbb079bafd9dbec98e",
+      "actual_sha256": "f94c63753aa8843f65b3ae0d185c556944713f76dbbbc2bbb079bafd9dbec98e",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/IDENTITY_ITQ50.npz",
+      "size_bytes": 3906406,
+      "expected_sha256": "d746bbfcdfc38d39eda4c1c60e39e0640fea07999a32ead10ca4d4750b40d230",
+      "actual_sha256": "d746bbfcdfc38d39eda4c1c60e39e0640fea07999a32ead10ca4d4750b40d230",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L15_E00_W2/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 3906534,
+      "expected_sha256": "afb1c67ba8dbd40aeb2e8ca43a0f18db02cae5bdd7c5313e65d6ecda1f9f88a1",
+      "actual_sha256": "afb1c67ba8dbd40aeb2e8ca43a0f18db02cae5bdd7c5313e65d6ecda1f9f88a1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/LEGACY_IDENTITY_ITQ6.npz",
+      "size_bytes": 3906390,
+      "expected_sha256": "b076fa7e082a9a40b5465f12a8aff335ddcd827f580c056a5ef74f49c964d69b",
+      "actual_sha256": "b076fa7e082a9a40b5465f12a8aff335ddcd827f580c056a5ef74f49c964d69b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/IDENTITY_ITQ50.npz",
+      "size_bytes": 3906382,
+      "expected_sha256": "bb96d904997c18e02afbcb191847f34466201620c12d2ed42025395cbe90f0fa",
+      "actual_sha256": "bb96d904997c18e02afbcb191847f34466201620c12d2ed42025395cbe90f0fa",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0012",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0012_INTERNAL_LATENT_ROTATION/L31_E07_W1/ORTHOGONAL_INIT_ITQ50.npz",
+      "size_bytes": 3906490,
+      "expected_sha256": "00817cb08c01eb990c6b96f0394730ccdd31908569a7e687fed314f864b16f06",
+      "actual_sha256": "00817cb08c01eb990c6b96f0394730ccdd31908569a7e687fed314f864b16f06",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_q/attention_q_TWO_BRANCH.npz",
+      "size_bytes": 1115714,
+      "expected_sha256": "1190b675826aef96a4a46038aa4271c5dac5ed7b190d05f7dbfbf9fa28b6bab3",
+      "actual_sha256": "1190b675826aef96a4a46038aa4271c5dac5ed7b190d05f7dbfbf9fa28b6bab3",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_k/attention_k_TWO_BRANCH.npz",
+      "size_bytes": 282386,
+      "expected_sha256": "7a15da58c33ec4ea3aabde749514dab830344ec594765c5b8bff2392fe7aa632",
+      "actual_sha256": "7a15da58c33ec4ea3aabde749514dab830344ec594765c5b8bff2392fe7aa632",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_v/attention_v_TWO_BRANCH.npz",
+      "size_bytes": 282394,
+      "expected_sha256": "5bf14572d11e281aa2fa0ad2ffba6e329c6a0b287a660ca71a8021b5789fcb00",
+      "actual_sha256": "5bf14572d11e281aa2fa0ad2ffba6e329c6a0b287a660ca71a8021b5789fcb00",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_o/attention_o_TWO_BRANCH.npz",
+      "size_bytes": 1115714,
+      "expected_sha256": "ff8e7404d2100fb925757e489bbb101a55a5704a074455c9d3c75485ec859380",
+      "actual_sha256": "ff8e7404d2100fb925757e489bbb101a55a5704a074455c9d3c75485ec859380",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w2/expert_w2_TWO_BRANCH.npz",
+      "size_bytes": 3892186,
+      "expected_sha256": "4c7318813220801a4b0a130b08d2172e1847d29fe8a76d826c5560f679e3aa45",
+      "actual_sha256": "4c7318813220801a4b0a130b08d2172e1847d29fe8a76d826c5560f679e3aa45",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w3/expert_w3_TWO_BRANCH.npz",
+      "size_bytes": 3892174,
+      "expected_sha256": "5eea9b5939063f3b014577f65124be81df4d63bca058707b2b7732f63ec782d0",
+      "actual_sha256": "5eea9b5939063f3b014577f65124be81df4d63bca058707b2b7732f63ec782d0",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0008",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/lm_head/lm_head_TWO_BRANCH.npz",
+      "size_bytes": 8685592,
+      "expected_sha256": "7eb7f13f734313dfef0c2d37914966c72f8defe13f161cfdb6037d1403387c40",
+      "actual_sha256": "7eb7f13f734313dfef0c2d37914966c72f8defe13f161cfdb6037d1403387c40",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_q/attention_q_FP16_SVD.npz",
+      "size_bytes": 1100592,
+      "expected_sha256": "72ddde792a2263ea2d976f9b563512ced8a50bd242fee508c4a699fe44da34d1",
+      "actual_sha256": "72ddde792a2263ea2d976f9b563512ced8a50bd242fee508c4a699fe44da34d1",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_k/attention_k_FP16_SVD.npz",
+      "size_bytes": 279340,
+      "expected_sha256": "2cc53db101e5a362b8ef15dbda20c53d79f2e913921258aab8347ece7b63d06b",
+      "actual_sha256": "2cc53db101e5a362b8ef15dbda20c53d79f2e913921258aab8347ece7b63d06b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_v/attention_v_FP16_SVD.npz",
+      "size_bytes": 279340,
+      "expected_sha256": "c0a05a4b7de161fd8b43891ed9fa8bbb702cdd0f6cbefd137d781492ebf0990a",
+      "actual_sha256": "c0a05a4b7de161fd8b43891ed9fa8bbb702cdd0f6cbefd137d781492ebf0990a",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/attention_o/attention_o_FP16_SVD.npz",
+      "size_bytes": 1100592,
+      "expected_sha256": "156782f7ac6980375e67e3d3a49a3318ccaf924c335cfb5af9fd23b7c8b0924b",
+      "actual_sha256": "156782f7ac6980375e67e3d3a49a3318ccaf924c335cfb5af9fd23b7c8b0924b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w2/expert_w2_FP16_SVD.npz",
+      "size_bytes": 3873636,
+      "expected_sha256": "decac493891b431f1384676894270d5b2d7fd66889cdeb2ceeae92d3fb7b13af",
+      "actual_sha256": "decac493891b431f1384676894270d5b2d7fd66889cdeb2ceeae92d3fb7b13af",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/expert_w3/expert_w3_FP16_SVD.npz",
+      "size_bytes": 3873636,
+      "expected_sha256": "fc908183d56b758f1e351d4fccd6cb03722b96abb8d01cc5d08890838fa987b6",
+      "actual_sha256": "fc908183d56b758f1e351d4fccd6cb03722b96abb8d01cc5d08890838fa987b6",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0009",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0009_FAIR_SVD_BASELINES/lm_head/lm_head_FP16_SVD.npz",
+      "size_bytes": 8666280,
+      "expected_sha256": "cb19ecf10575ff6e7660f7c6a98c2b4fc78110d8a398766368fded2cca51da6b",
+      "actual_sha256": "cb19ecf10575ff6e7660f7c6a98c2b4fc78110d8a398766368fded2cca51da6b",
+      "status": "VERIFIED"
+    },
+    {
+      "experiment": "EXP0007",
+      "artifact": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0007_TWO_BRANCH_RESIDUAL_COMPRESSION/EXP0007_TWO_BRANCH_BINARY_FACTORS.npz",
+      "size_bytes": 4028586,
+      "actual_sha256": "50fca9d26a34bce8601d153c8f8bedab3311428330e0a376ddbb594369bc2b52",
+      "status": "VERIFIED"
+    }
+  ]
+}

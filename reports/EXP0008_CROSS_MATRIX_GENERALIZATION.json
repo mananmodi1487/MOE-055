@@ -1,0 +1,274 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0008",
+  "stage": "CROSS_MATRIX_GENERALIZATION",
+  "created_utc": "2026-12-25T21:09:53Z",
+  "source_model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "pinned_revision": "61fe3409c6dad76cdbc1afcff546d2055a4755e9",
+  "target_logical_bpw": 0.53,
+  "strict_actual_bpw_limit": 0.55,
+  "training_steps": 60,
+  "requested_matrices": [
+    "attention_q",
+    "attention_k",
+    "attention_v",
+    "attention_o",
+    "expert_w2",
+    "expert_w3",
+    "lm_head"
+  ],
+  "completed_count": 7,
+  "failed_or_review_count": 0,
+  "results": [
+    {
+      "status": "COMPLETED",
+      "category": "attention_q",
+      "source_key": "model.layers.0.self_attn.q_proj.weight",
+      "source_shape": [
+        4096,
+        4096
+      ],
+      "source_sha256": "c52eb57b9fb0133a05f7c336026953bac9de378d0b9f138f7ad00b656363bb4e",
+      "parameters": 16777216,
+      "rank_per_branch": 524,
+      "logical_bpw": 0.5293426513671875,
+      "artifact_bytes": 1115714,
+      "actual_serialized_bpw": 0.5320138931274414,
+      "artifact_sha256": "1190b675826aef96a4a46038aa4271c5dac5ed7b190d05f7dbfbf9fa28b6bab3",
+      "initial_metrics": {
+        "relative_error": 0.3685979366851918,
+        "cosine_similarity": 0.9474503110360798,
+        "mse": 1.5573654247853615e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.32116643498690567,
+        "cosine_similarity": 0.9498286346026903,
+        "mse": 1.18234721022265e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.3211614024516262,
+        "cosine_similarity": 0.9498288092806476,
+        "mse": 1.1823101568024838e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_q/attention_q_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_q/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "category": "attention_k",
+      "source_key": "model.layers.0.self_attn.k_proj.weight",
+      "source_shape": [
+        1024,
+        4096
+      ],
+      "source_sha256": "c676265920e53d85140bbae344997bb8436467393b2598d53cb8242dd9f805c8",
+      "parameters": 4194304,
+      "rank_per_branch": 199,
+      "logical_bpw": 0.5279388427734375,
+      "artifact_bytes": 282386,
+      "actual_serialized_bpw": 0.5386085510253906,
+      "artifact_sha256": "7a15da58c33ec4ea3aabde749514dab830344ec594765c5b8bff2392fe7aa632",
+      "initial_metrics": {
+        "relative_error": 0.4406475339522897,
+        "cosine_similarity": 0.9070137636065518,
+        "mse": 3.255429792332748e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.4024886825584758,
+        "cosine_similarity": 0.9155900782281392,
+        "mse": 2.71602017671749e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.4024893897587523,
+        "cosine_similarity": 0.9155899583941445,
+        "mse": 2.716029721194096e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_k/attention_k_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_k/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "category": "attention_v",
+      "source_key": "model.layers.0.self_attn.v_proj.weight",
+      "source_shape": [
+        1024,
+        4096
+      ],
+      "source_sha256": "c3b161361e9c1fba7dd6b0bcc11ed9710f28ad717060d7a83fd79cab47a1c2d6",
+      "parameters": 4194304,
+      "rank_per_branch": 199,
+      "logical_bpw": 0.5279388427734375,
+      "artifact_bytes": 282394,
+      "actual_serialized_bpw": 0.5386238098144531,
+      "artifact_sha256": "5bf14572d11e281aa2fa0ad2ffba6e329c6a0b287a660ca71a8021b5789fcb00",
+      "initial_metrics": {
+        "relative_error": 0.7445636790143192,
+        "cosine_similarity": 0.667556092694411,
+        "mse": 2.1579269016649924e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7428595739780778,
+        "cosine_similarity": 0.6694490124824144,
+        "mse": 2.1480603825410175e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7428598247232842,
+        "cosine_similarity": 0.6694487546659528,
+        "mse": 2.1480618326560964e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_v/attention_v_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_v/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "category": "attention_o",
+      "source_key": "model.layers.0.self_attn.o_proj.weight",
+      "source_shape": [
+        4096,
+        4096
+      ],
+      "source_sha256": "f42139fc6144e3ea926eb79379136a14b2f0d37b2853af54499f074c00d65b10",
+      "parameters": 16777216,
+      "rank_per_branch": 524,
+      "logical_bpw": 0.5293426513671875,
+      "artifact_bytes": 1115714,
+      "actual_serialized_bpw": 0.5320138931274414,
+      "artifact_sha256": "ff8e7404d2100fb925757e489bbb101a55a5704a074455c9d3c75485ec859380",
+      "initial_metrics": {
+        "relative_error": 0.7234195768861136,
+        "cosine_similarity": 0.6904189910596363,
+        "mse": 2.7896352563984096e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.7224986786479446,
+        "cosine_similarity": 0.6913748215729979,
+        "mse": 2.782537480358948e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.7224989881305008,
+        "cosine_similarity": 0.691374486788559,
+        "mse": 2.7825398641612225e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/attention_o/attention_o_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/attention_o/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "category": "expert_w2",
+      "source_key": "model.layers.0.block_sparse_moe.experts.0.w2.weight",
+      "source_shape": [
+        4096,
+        14336
+      ],
+      "source_sha256": "281bd559571d9d1045f3f60b57e751ad7b709a5c89999c0952ece40338a841b9",
+      "parameters": 58720256,
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "artifact_bytes": 3892186,
+      "actual_serialized_bpw": 0.5302682604108538,
+      "artifact_sha256": "4c7318813220801a4b0a130b08d2172e1847d29fe8a76d826c5560f679e3aa45",
+      "initial_metrics": {
+        "relative_error": 0.8096382816930794,
+        "cosine_similarity": 0.5869494268114106,
+        "mse": 7.770172685890463e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8092891862843186,
+        "cosine_similarity": 0.5874170398401274,
+        "mse": 7.76347352928197e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8092891747497739,
+        "cosine_similarity": 0.5874170859962107,
+        "mse": 7.76347330798127e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w2/expert_w2_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/expert_w2/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "category": "expert_w3",
+      "source_key": "model.layers.0.block_sparse_moe.experts.0.w3.weight",
+      "source_shape": [
+        14336,
+        4096
+      ],
+      "source_sha256": "6f273082f76c16b9861628d8e3006073e86a1047e1700bdf98101102b738503f",
+      "parameters": 58720256,
+      "rank_per_branch": 826,
+      "logical_bpw": 0.5294995989118304,
+      "artifact_bytes": 3892174,
+      "actual_serialized_bpw": 0.5302666255405971,
+      "artifact_sha256": "5eea9b5939063f3b014577f65124be81df4d63bca058707b2b7732f63ec782d0",
+      "initial_metrics": {
+        "relative_error": 0.7447656724940525,
+        "cosine_similarity": 0.6674015152355974,
+        "mse": 6.33905227353323e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.744359863306316,
+        "cosine_similarity": 0.6677840641853587,
+        "mse": 6.3321460883804e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.744359960132844,
+        "cosine_similarity": 0.6677839859623587,
+        "mse": 6.332147735754986e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/expert_w3/expert_w3_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/expert_w3/RESUME.pt"
+    },
+    {
+      "status": "COMPLETED",
+      "category": "lm_head",
+      "source_key": "lm_head.weight",
+      "source_shape": [
+        32002,
+        4096
+      ],
+      "source_sha256": "9d7c0080f482b08504b21861404443c9c7ce9254025dbc33a0243a9f6f6ef215",
+      "parameters": 131080192,
+      "rank_per_branch": 945,
+      "logical_bpw": 0.5297584245222955,
+      "artifact_bytes": 8685592,
+      "actual_serialized_bpw": 0.5300933340103744,
+      "artifact_sha256": "7eb7f13f734313dfef0c2d37914966c72f8defe13f161cfdb6037d1403387c40",
+      "initial_metrics": {
+        "relative_error": 0.806362692918172,
+        "cosine_similarity": 0.5918717779964312,
+        "mse": 8.299266011481011e-05
+      },
+      "final_metrics": {
+        "relative_error": 0.8053138357092509,
+        "cosine_similarity": 0.5930000071941037,
+        "mse": 8.277689904809228e-05
+      },
+      "stored_artifact_metrics": {
+        "relative_error": 0.8053135708167264,
+        "cosine_similarity": 0.5930002319068429,
+        "mse": 8.277684459235793e-05
+      },
+      "budget_pass": true,
+      "reload_verification_pass": true,
+      "artifact_path": "/content/drive/MyDrive/MOE-055/04_Compression_Experiments/EXP0008_CROSS_MATRIX_GENERALIZATION/lm_head/lm_head_TWO_BRANCH.npz",
+      "checkpoint_path": "/content/drive/MyDrive/MOE-055/06_Training_Artifacts/EXP0008_CROSS_MATRIX_TRAINING/lm_head/RESUME.pt"
+    }
+  ],
+  "excluded_categories": {
+    "router_gate": "Two-branch FP16 scale overhead alone exceeds the 0.55 BPW budget for shape (8, 4096).",
+    "expert_w1": "Existing EXP0007 artifact retained as the baseline."
+  },
+  "whole_model_055_bpw": "NOT_ACHIEVED"
+}

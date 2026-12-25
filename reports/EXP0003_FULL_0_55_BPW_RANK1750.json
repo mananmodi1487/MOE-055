@@ -1,0 +1,52 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0003_FULL_0_55_BPW_RANK1750",
+  "model": "dphn/dolphin-2.7-mixtral-8x7b",
+  "tensor": "layer0.expert0.w1.weight",
+  "parameters": 58720256,
+  "matrix_shape": [
+    14336,
+    4096
+  ],
+  "target_bpw": 0.55,
+  "rank": 1750,
+  "svd_comparisons": {
+    "512": {
+      "relative_error": 0.6965245008468628,
+      "cosine_similarity": 0.7175331115722656,
+      "mse": 5.7534303778083995e-05
+    },
+    "1024": {
+      "relative_error": 0.5379768013954163,
+      "cosine_similarity": 0.8429597616195679,
+      "mse": 3.43226820405107e-05
+    },
+    "1536": {
+      "relative_error": 0.42306336760520935,
+      "cosine_similarity": 0.9061002731323242,
+      "mse": 2.1225840100669302e-05
+    },
+    "1750": {
+      "relative_error": 0.3868705630302429,
+      "cosine_similarity": 0.9221341609954834,
+      "mse": 1.7749471226125024e-05
+    }
+  },
+  "itq_iterations": 8,
+  "itq_factor_mse": 0.9782013893127441,
+  "binary_reconstruction": {
+    "relative_error": 0.7397476434707642,
+    "cosine_similarity": 0.6728845238685608,
+    "mse": 6.489649967988953e-05
+  },
+  "stored_fp16_scale_metrics": {
+    "relative_error": 0.7397476434707642,
+    "cosine_similarity": 0.672884464263916,
+    "mse": 6.489649967988953e-05
+  },
+  "actual_artifact_bytes": 4036780,
+  "actual_serialized_bpw": 0.5499676295689174,
+  "artifact_sha256": "719c9cebeb2d88975bb69a5aad263d60ea87e83d3e9f121b1ae429b8d6a0eccc",
+  "artifact": "EXP0003_RANK1750_BINARY_FACTORS.npz",
+  "whole_model_0_55_bpw_achieved": false
+}

@@ -143,7 +143,87 @@
       "verified": true
     }
   ],
-  "status": "downloading",
-  "updated_at": "2026-12-25 20:12:52",
-  "downloaded_file_count": 27
+  "status": "complete",
+  "updated_at": "2026-12-25 20:12:55",
+  "downloaded_file_count": 27,
+  "verified_shards": [
+    {
+      "filename": "pytorch_model-00001-of-00019.bin",
+      "size_bytes": 4892837185
+    },
+    {
+      "filename": "pytorch_model-00002-of-00019.bin",
+      "size_bytes": 4983016125
+    },
+    {
+      "filename": "pytorch_model-00003-of-00019.bin",
+      "size_bytes": 4983016209
+    },
+    {
+      "filename": "pytorch_model-00004-of-00019.bin",
+      "size_bytes": 4899045759
+    },
+    {
+      "filename": "pytorch_model-00005-of-00019.bin",
+      "size_bytes": 4983016161
+    },
+    {
+      "filename": "pytorch_model-00006-of-00019.bin",
+      "size_bytes": 4983016125
+    },
+    {
+      "filename": "pytorch_model-00007-of-00019.bin",
+      "size_bytes": 4899045759
+    },
+    {
+      "filename": "pytorch_model-00008-of-00019.bin",
+      "size_bytes": 4983016185
+    },
+    {
+      "filename": "pytorch_model-00009-of-00019.bin",
+      "size_bytes": 4983016125
+    },
+    {
+      "filename": "pytorch_model-00010-of-00019.bin",
+      "size_bytes": 4899045759
+    },
+    {
+      "filename": "pytorch_model-00011-of-00019.bin",
+      "size_bytes": 4983016149
+    },
+    {
+      "filename": "pytorch_model-00012-of-00019.bin",
+      "size_bytes": 4983016149
+    },
+    {
+      "filename": "pytorch_model-00013-of-00019.bin",
+      "size_bytes": 4983016125
+    },
+    {
+      "filename": "pytorch_model-00014-of-00019.bin",
+      "size_bytes": 4899045759
+    },
+    {
+      "filename": "pytorch_model-00015-of-00019.bin",
+      "size_bytes": 4983016185
+    },
+    {
+      "filename": "pytorch_model-00016-of-00019.bin",
+      "size_bytes": 4983016125
+    },
+    {
+      "filename": "pytorch_model-00017-of-00019.bin",
+      "size_bytes": 4899045759
+    },
+    {
+      "filename": "pytorch_model-00018-of-00019.bin",
+      "size_bytes": 4983016161
+    },
+    {
+      "filename": "pytorch_model-00019-of-00019.bin",
+      "size_bytes": 4221705063
+    }
+  ],
+  "actual_shard_bytes": 93405964867,
+  "completed_at": "2026-12-25 20:12:55"
 }

@@ -1,0 +1,32 @@
+{
+  "project": "MOE-055",
+  "experiment": "EXP0006_FOUR_SCALE_LITTLEBIT_REIMPLEMENTATION",
+  "status": "training_interrupted_before_first_optimizer_step",
+  "source_matrix": {
+    "name": "model.layers.0.block_sparse_moe.experts.0.w1.weight",
+    "shape": [
+      14336,
+      4096
+    ],
+    "parameters": 58720256
+  },
+  "initialization": {
+    "method": "randomized SVD + joint ITQ + four rank-one magnitude scales",
+    "rank": 1728,
+    "theoretical_bpw": 0.5483747209821429,
+    "initial_relative_error": 0.7508535442422641,
+    "initial_cosine_similarity": 0.6613733626252105,
+    "qat_steps_completed": 0
+  },
+  "failure": {
+    "type": "PyTorch autograd graph reused across chunked backward calls",
+    "cause": "Scale tensors were computed once outside the chunk loop; each chunk called backward on the same exp/log-scale graph.",
+    "fix": "Recompute u1/u2/v1/v2 from the leaf log-scale parameters inside every chunk before constructing that chunk's loss.",
+    "requires_source_redownload": false,
+    "requires_matrix_reextraction": false,
+    "requires_runtime_restart": false
+  },
+  "next_action": "Resume from the original extracted Drive matrix, reinitialize factors, save an initial resumable checkpoint, and run chunk-local autograd with periodic Drive checkpoints.",
+  "license_note": "Independent mathematical implementation; do not copy CC BY-NC upstream source into the project.",
+  "whole_model_0_55_bpw_achieved": false
+}

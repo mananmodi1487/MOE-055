@@ -126,9 +126,24 @@
       "filename": "pytorch_model.bin.index.json",
       "size_bytes": 92658,
       "verified": true
+    },
+    {
+      "filename": "special_tokens_map.json",
+      "size_bytes": 443,
+      "verified": true
+    },
+    {
+      "filename": "tokenizer.model",
+      "size_bytes": 493443,
+      "verified": true
+    },
+    {
+      "filename": "tokenizer_config.json",
+      "size_bytes": 1696,
+      "verified": true
     }
   ],
   "status": "downloading",
-  "updated_at": "2026-12-25 20:12:43",
-  "downloaded_file_count": 24
+  "updated_at": "2026-12-25 20:12:52",
+  "downloaded_file_count": 27
 }
